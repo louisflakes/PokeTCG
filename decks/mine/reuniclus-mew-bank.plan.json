@@ -1,0 +1,7 @@
+{
+ "summary": "Mew ex leads and uses Secret Guidance to spread Psychic energy on the bench, then Budding Expeditioner returns it to hand before it is knocked out. Reuniclus (+30 HP per Psychic energy, 1 point when knocked out) walls the Active spot. Mega Diancie ex waits on the bench with Eviolite until Brilliant Storm (40 + 20 per Psychic energy in play) can knock out the opponent's attacker; Lyra or Peculiar Plaza + X Speed switch it in without losing energy.",
+ "attackers": [{"name": "Reuniclus", "weight": 1.0}, {"name": "Mega Diancie ex", "weight": 0.9}, {"name": "Mew ex", "weight": 0.3}],
+ "front": ["Mew ex", "Reuniclus"],
+ "setup": ["Solosis", "Mew ex"],
+ "bench_target": 3
+}

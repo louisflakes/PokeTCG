@@ -4,6 +4,7 @@
 Usage:
   python3 scripts/playtest.py decks/mine/my-deck.txt                  # all tiers, 200 games each
   python3 scripts/playtest.py decks/mine/my-deck.txt --tier 1 -n 400
+  python3 scripts/playtest.py decks/mine/my-deck.txt --vs hoopa-ex-mega-absol-ex suicune-ex-baxcalibur
   python3 scripts/playtest.py decks/mine/my-deck.txt --bot base       # plain deckgym bot
   python3 scripts/playtest.py --analyze reports/raw/<file>.json       # re-render a saved run
 
@@ -274,7 +275,10 @@ def analyze(res, index):
 def run_sim(args, deck, out_raw, replay_dir, bot, opp_bot):
     opponents = ROOT / "decks/meta"
     index = json.loads((ROOT / "decks/meta/index.json").read_text())
-    chosen = [d for d in index["decks"] if args.tier in (None, d["tier"])]
+    chosen = [d for d in index["decks"] if args.tier in (None, d["tier"])
+              and (not args.vs or d["slug"] in args.vs)]
+    if args.vs and len(chosen) != len(args.vs):
+        sys.exit(f"unknown --vs deck(s): {sorted(set(args.vs) - {d['slug'] for d in chosen})}")
     tmp = ROOT / "reports/.opponents"
     shutil.rmtree(tmp, ignore_errors=True)
     tmp.mkdir(parents=True)
@@ -349,6 +353,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("deck", nargs="?")
     ap.add_argument("--tier", type=int, choices=[1, 2, 3])
+    ap.add_argument("--vs", nargs="+", metavar="SLUG", help="only these meta decks (file names in decks/meta without .txt)")
     ap.add_argument("-n", "--games", type=int, default=200)
     ap.add_argument("--bot", choices=["plan", "base"], default="base")
     ap.add_argument("--opp-bot", choices=["plan", "base"], default="base")
