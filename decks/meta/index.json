@@ -1,0 +1,581 @@
+{
+ "source": "https://play.limitlesstcg.com/decks?game=POCKET&format=standard&set=C1",
+ "format": "Standard, through C1",
+ "fetched": "2026-12-09",
+ "tiers": {
+  "1": "meta share >= 5%",
+  "2": "2-5%",
+  "3": "1-2%"
+ },
+ "decks": [
+  {
+   "rank": 1,
+   "name": "Mega Charizard Y ex Entei ex",
+   "count": 1841,
+   "share": 12.81,
+   "record": {
+    "wins": 4483,
+    "losses": 4251,
+    "ties": 180
+   },
+   "winRate": 50.29,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/mega-charizard-y-ex-b1a-entei-ex-a4a?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6ae6b6910d00101b48bf3b1c/player/vinsgg/decklist",
+   "slug": "mega-charizard-y-ex-entei-ex",
+   "tier": 1,
+   "energy": [
+    "fire"
+   ],
+   "file": "decks/meta/mega-charizard-y-ex-entei-ex.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 2,
+   "name": "Hoopa ex Mega Absol ex",
+   "count": 1079,
+   "share": 7.51,
+   "record": {
+    "wins": 3020,
+    "losses": 2606,
+    "ties": 103
+   },
+   "winRate": 52.71,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/hoopa-ex-b4-mega-absol-ex-b1?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6ae7f6340d00101b48bf453d/player/douka/decklist",
+   "slug": "hoopa-ex-mega-absol-ex",
+   "tier": 1,
+   "energy": [
+    "darkness"
+   ],
+   "file": "decks/meta/hoopa-ex-mega-absol-ex.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 3,
+   "name": "Suicune ex Baxcalibur",
+   "count": 1063,
+   "share": 7.4,
+   "record": {
+    "wins": 2673,
+    "losses": 2399,
+    "ties": 121
+   },
+   "winRate": 51.47,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/suicune-ex-a4a-baxcalibur-b2a?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6adf974322fd412b92a4d595/player/silveronion/decklist",
+   "slug": "suicune-ex-baxcalibur",
+   "tier": 1,
+   "energy": [
+    "water"
+   ],
+   "file": "decks/meta/suicune-ex-baxcalibur.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 4,
+   "name": "Mega Altaria ex Espeon",
+   "count": 818,
+   "share": 5.69,
+   "record": {
+    "wins": 2368,
+    "losses": 1905,
+    "ties": 111
+   },
+   "winRate": 54.01,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/mega-altaria-ex-b1-espeon-b3a?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6ae60598ae67092a4073fd96/player/klq_mm93/decklist",
+   "slug": "mega-altaria-ex-espeon",
+   "tier": 1,
+   "energy": [
+    "psychic"
+   ],
+   "file": "decks/meta/mega-altaria-ex-espeon.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 5,
+   "name": "Magnezone Miraidon ex",
+   "count": 746,
+   "share": 5.19,
+   "record": {
+    "wins": 2040,
+    "losses": 1674,
+    "ties": 68
+   },
+   "winRate": 53.94,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/magnezone-b1a-miraidon-ex-b3a?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6ae605e6ae67092a4073fd99/player/pierfigo/decklist",
+   "slug": "magnezone-miraidon-ex",
+   "tier": 1,
+   "energy": [
+    "lightning"
+   ],
+   "file": "decks/meta/magnezone-miraidon-ex.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 6,
+   "name": "Mega Altaria ex Greninja",
+   "count": 744,
+   "share": 5.18,
+   "record": {
+    "wins": 2072,
+    "losses": 1713,
+    "ties": 96
+   },
+   "winRate": 53.39,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/mega-altaria-ex-b1-greninja-a1?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6ad2a63e8a8383117e3ed624/player/avuuado/decklist",
+   "slug": "mega-altaria-ex-greninja",
+   "tier": 1,
+   "energy": [
+    "psychic"
+   ],
+   "file": "decks/meta/mega-altaria-ex-greninja.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 7,
+   "name": "Vespiquen ex Shuckle ex",
+   "count": 729,
+   "share": 5.07,
+   "record": {
+    "wins": 1901,
+    "losses": 1659,
+    "ties": 42
+   },
+   "winRate": 52.78,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/vespiquen-ex-b4-shuckle-ex-a4?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6ae7fbcb0d00101b48bf45b5/player/hectordf/decklist",
+   "slug": "vespiquen-ex-shuckle-ex",
+   "tier": 1,
+   "energy": [
+    "fighting"
+   ],
+   "file": "decks/meta/vespiquen-ex-shuckle-ex.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 8,
+   "name": "Mega Lucario ex Lucario",
+   "count": 714,
+   "share": 4.97,
+   "record": {
+    "wins": 1700,
+    "losses": 1582,
+    "ties": 42
+   },
+   "winRate": 51.14,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/mega-lucario-ex-b3-lucario-a2?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6ae7fbcb0d00101b48bf45b5/player/hectordf/decklist",
+   "slug": "mega-lucario-ex-lucario",
+   "tier": 2,
+   "energy": [
+    "fighting"
+   ],
+   "file": "decks/meta/mega-lucario-ex-lucario.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 9,
+   "name": "Umbreon Hydreigon",
+   "count": 640,
+   "share": 4.45,
+   "record": {
+    "wins": 1417,
+    "losses": 1591,
+    "ties": 43
+   },
+   "winRate": 46.44,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/umbreon-c1-hydreigon-b1?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6ae7fbcb0d00101b48bf45b5/player/yt_yoshgaming/decklist",
+   "slug": "umbreon-hydreigon",
+   "tier": 2,
+   "energy": [
+    "darkness"
+   ],
+   "file": "decks/meta/umbreon-hydreigon.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 10,
+   "name": "Mega Greninja ex Greninja ex",
+   "count": 502,
+   "share": 3.49,
+   "record": {
+    "wins": 977,
+    "losses": 1191,
+    "ties": 46
+   },
+   "winRate": 44.13,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/mega-greninja-ex-c1-greninja-ex-b1?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6aea43600c463890f304aa2e/player/syr/decklist",
+   "slug": "mega-greninja-ex-greninja-ex",
+   "tier": 2,
+   "energy": [
+    "water"
+   ],
+   "file": "decks/meta/mega-greninja-ex-greninja-ex.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 11,
+   "name": "Giratina ex Dragonair",
+   "count": 420,
+   "share": 2.92,
+   "record": {
+    "wins": 1021,
+    "losses": 1014,
+    "ties": 39
+   },
+   "winRate": 49.23,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/giratina-ex-c1-dragonair-b4?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6aebb4d60c463890f304b691/player/lightxz/decklist",
+   "slug": "giratina-ex-dragonair",
+   "tier": 2,
+   "energy": [
+    "grass",
+    "psychic"
+   ],
+   "file": "decks/meta/giratina-ex-dragonair.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 12,
+   "name": "Hydreigon Mega Absol ex",
+   "count": 404,
+   "share": 2.81,
+   "record": {
+    "wins": 1096,
+    "losses": 925,
+    "ties": 35
+   },
+   "winRate": 53.31,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/hydreigon-mega-absol-ex-b1?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6af23fcee99f3235a75e52e1/player/coffplays/decklist",
+   "slug": "hydreigon-mega-absol-ex",
+   "tier": 2,
+   "energy": [
+    "darkness"
+   ],
+   "file": "decks/meta/hydreigon-mega-absol-ex.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 13,
+   "name": "Mega Manectric ex Heliolisk",
+   "count": 382,
+   "share": 2.66,
+   "record": {
+    "wins": 937,
+    "losses": 898,
+    "ties": 32
+   },
+   "winRate": 50.19,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/mega-manectric-ex-b2b-heliolisk-b4?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6adf974322fd412b92a4d595/player/naoki/decklist",
+   "slug": "mega-manectric-ex-heliolisk",
+   "tier": 2,
+   "energy": [
+    "lightning"
+   ],
+   "file": "decks/meta/mega-manectric-ex-heliolisk.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 14,
+   "name": "Greninja ex Mega Greninja ex",
+   "count": 372,
+   "share": 2.59,
+   "record": {
+    "wins": 903,
+    "losses": 933,
+    "ties": 49
+   },
+   "winRate": 47.9,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/greninja-ex-b1-mega-greninja-ex-c1?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6af061fae99f3235a75e406a/player/iamcomplex/decklist",
+   "slug": "greninja-ex-mega-greninja-ex",
+   "tier": 2,
+   "energy": [
+    "water"
+   ],
+   "file": "decks/meta/greninja-ex-mega-greninja-ex.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 15,
+   "name": "Mega Sceptile ex Greninja",
+   "count": 301,
+   "share": 2.09,
+   "record": {
+    "wins": 765,
+    "losses": 701,
+    "ties": 38
+   },
+   "winRate": 50.86,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/mega-sceptile-ex-b3-greninja-a1?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6ae921ab0c463890f304a00b/player/golfermt/decklist",
+   "slug": "mega-sceptile-ex-greninja",
+   "tier": 2,
+   "energy": [
+    "grass",
+    "water"
+   ],
+   "file": "decks/meta/mega-sceptile-ex-greninja.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 16,
+   "name": "Entei ex Charizard",
+   "count": 299,
+   "share": 2.08,
+   "record": {
+    "wins": 835,
+    "losses": 727,
+    "ties": 34
+   },
+   "winRate": 52.32,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/entei-ex-a4a-charizard-c1?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6b076ea8e0b5cca158bbd910/player/strawberrycrepecookie/decklist",
+   "slug": "entei-ex-charizard",
+   "tier": 2,
+   "energy": [
+    "fire"
+   ],
+   "file": "decks/meta/entei-ex-charizard.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 17,
+   "name": "Mega Mewtwo X ex Mew ex",
+   "count": 284,
+   "share": 1.98,
+   "record": {
+    "wins": 722,
+    "losses": 736,
+    "ties": 42
+   },
+   "winRate": 48.13,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/mega-mewtwo-x-ex-mew-ex-c1?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6ad2a63e8a8383117e3ed624/player/elliedark/decklist",
+   "slug": "mega-mewtwo-x-ex-mew-ex",
+   "tier": 3,
+   "energy": [
+    "psychic"
+   ],
+   "file": "decks/meta/mega-mewtwo-x-ex-mew-ex.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 18,
+   "name": "Dedenne ex Indeedee ex",
+   "count": 261,
+   "share": 1.82,
+   "record": {
+    "wins": 715,
+    "losses": 594,
+    "ties": 29
+   },
+   "winRate": 53.44,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/dedenne-ex-b3b-indeedee-ex-b1?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6b0473a6ada8eea1c94d0e91/player/itachi1820/decklist",
+   "slug": "dedenne-ex-indeedee-ex",
+   "tier": 3,
+   "energy": [
+    "lightning"
+   ],
+   "file": "decks/meta/dedenne-ex-indeedee-ex.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 19,
+   "name": "Mega Mewtwo X ex Mega Diancie ex",
+   "count": 248,
+   "share": 1.73,
+   "record": {
+    "wins": 590,
+    "losses": 550,
+    "ties": 19
+   },
+   "winRate": 50.91,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6aeb20970c463890f304b137/player/seraru/decklist",
+   "slug": "mega-mewtwo-x-ex-mega-diancie-ex",
+   "tier": 3,
+   "energy": [
+    "psychic"
+   ],
+   "file": "decks/meta/mega-mewtwo-x-ex-mega-diancie-ex.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 20,
+   "name": "Hoopa ex Mega Sableye ex",
+   "count": 210,
+   "share": 1.46,
+   "record": {
+    "wins": 592,
+    "losses": 504,
+    "ties": 20
+   },
+   "winRate": 53.05,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/hoopa-ex-b4-mega-sableye-ex-b3b?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6af46ffc00d53a11f5b91248/player/fansas/decklist",
+   "slug": "hoopa-ex-mega-sableye-ex",
+   "tier": 3,
+   "energy": [
+    "darkness"
+   ],
+   "file": "decks/meta/hoopa-ex-mega-sableye-ex.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 21,
+   "name": "Pikachu ex Pawmot",
+   "count": 205,
+   "share": 1.43,
+   "record": {
+    "wins": 408,
+    "losses": 509,
+    "ties": 13
+   },
+   "winRate": 43.87,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/pikachu-ex-pawmot-c1?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6adf974322fd412b92a4d595/player/fael24/decklist",
+   "slug": "pikachu-ex-pawmot",
+   "tier": 3,
+   "energy": [
+    "lightning"
+   ],
+   "file": "decks/meta/pikachu-ex-pawmot.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 22,
+   "name": "Chien-Pao ex Baxcalibur",
+   "count": 200,
+   "share": 1.39,
+   "record": {
+    "wins": 425,
+    "losses": 501,
+    "ties": 15
+   },
+   "winRate": 45.16,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/chien-pao-ex-baxcalibur-b2a?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6adfaf4022fd412b92a4d7e5/player/victorssito/decklist",
+   "slug": "chien-pao-ex-baxcalibur",
+   "tier": 3,
+   "energy": [
+    "water"
+   ],
+   "file": "decks/meta/chien-pao-ex-baxcalibur.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 23,
+   "name": "Mega Greninja ex Suicune ex",
+   "count": 200,
+   "share": 1.39,
+   "record": {
+    "wins": 441,
+    "losses": 523,
+    "ties": 20
+   },
+   "winRate": 44.82,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/mega-greninja-ex-c1-suicune-ex-a4a?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6adf974322fd412b92a4d595/player/goldgalladevgc/decklist",
+   "slug": "mega-greninja-ex-suicune-ex",
+   "tier": 3,
+   "energy": [
+    "water"
+   ],
+   "file": "decks/meta/mega-greninja-ex-suicune-ex.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 24,
+   "name": "Lopunny Raboot",
+   "count": 183,
+   "share": 1.27,
+   "record": {
+    "wins": 388,
+    "losses": 441,
+    "ties": 12
+   },
+   "winRate": 46.14,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/lopunny-raboot-c1?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6af7f847b2fccaf0272d1d2b/player/oooakooo/decklist",
+   "slug": "lopunny-raboot",
+   "tier": 3,
+   "energy": [
+    "psychic"
+   ],
+   "file": "decks/meta/lopunny-raboot.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 25,
+   "name": "Umbreon Mega Sableye ex",
+   "count": 162,
+   "share": 1.13,
+   "record": {
+    "wins": 441,
+    "losses": 412,
+    "ties": 20
+   },
+   "winRate": 50.52,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/umbreon-c1-mega-sableye-ex-b3b?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6af46ffc00d53a11f5b91248/player/frozzinnz/decklist",
+   "slug": "umbreon-mega-sableye-ex",
+   "tier": 3,
+   "energy": [
+    "darkness"
+   ],
+   "file": "decks/meta/umbreon-mega-sableye-ex.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 26,
+   "name": "Miraidon ex Magnezone",
+   "count": 152,
+   "share": 1.06,
+   "record": {
+    "wins": 398,
+    "losses": 359,
+    "ties": 17
+   },
+   "winRate": 51.42,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/miraidon-ex-b3a-magnezone-b1a?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6ae25e2222fd412b92a4ee06/player/brendon68/decklist",
+   "slug": "miraidon-ex-magnezone",
+   "tier": 3,
+   "energy": [
+    "lightning"
+   ],
+   "file": "decks/meta/miraidon-ex-magnezone.txt",
+   "cardCount": 20
+  },
+  {
+   "rank": 27,
+   "name": "Umbreon Mega Absol ex",
+   "count": 146,
+   "share": 1.02,
+   "record": {
+    "wins": 405,
+    "losses": 347,
+    "ties": 15
+   },
+   "winRate": 52.8,
+   "archetypeUrl": "https://play.limitlesstcg.com/decks/umbreon-c1-mega-absol-ex-b1?game=POCKET&format=standard&set=C1",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6af0a90de99f3235a75e42f5/player/soap728/decklist",
+   "slug": "umbreon-mega-absol-ex",
+   "tier": 3,
+   "energy": [
+    "darkness"
+   ],
+   "file": "decks/meta/umbreon-mega-absol-ex.txt",
+   "cardCount": 20
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+Energy: Water
+2 Froakie C1 40
+2 Frogadier C1 41
+1 Greninja A1 89
+1 Greninja ex B1 73
+1 Mega Greninja ex C1 42
+2 Suicune ex A4a 20
+2 Professor's Research P-A 7
+1 Cyrus A2 150
+1 Mars A2 155
+1 May B1 223
+1 Serena's Choice C1 127
+2 Poké Ball P-A 5
+1 Rare Candy A3 144
+1 Field Blower B3 147
+1 Soothing Shore B4 154

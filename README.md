@@ -1,6 +1,13 @@
 # PokeTCG
 
-Deckbuilding tools for **Pokémon TCG Pocket**.
+Deckbuilding tools for **Pokémon TCG Pocket**. The intended workflow: describe a deck in plain language to Claude, have it build the 20-card list from `data/cards.json`, then playtest it in simulation against the current meta decks, tier by tier.
+
+| Folder | What it is |
+|---|---|
+| `data/` | Every card in the game (see below) |
+| `decks/meta/` | Current tournament meta: one sample list per archetype, with tier, share and win rate |
+| `decks/mine/` | Decks we design |
+| `scripts/` | Build the card library, fetch the meta, set up the simulator |
 
 ## Card library
 
@@ -51,3 +58,24 @@ The script downloads two community datasets at pinned commits and merges them by
 - [bcollazo/deckgym-core](https://github.com/bcollazo/deckgym-core) (AGPL-3.0): attack, ability and trainer effect text.
 
 Pokémon and all card names and text are © Nintendo / Creatures / GAME FREAK / The Pokémon Company. This is a fan project.
+
+## Meta decks
+
+```bash
+python3 scripts/fetch_meta.py            # current format (through C1)
+```
+
+This downloads the archetype table from [Limitless](https://play.limitlesstcg.com/decks?game=POCKET) for the current format. For each archetype with at least 1% meta share, it saves the top-placing decklist to `decks/meta/<slug>.txt`. Each deck's rank, tier, meta share, win rate and source links go into `decks/meta/index.json`.
+
+Tiers mean how often you will meet the deck: **Tier 1** has 5% meta share or more, **Tier 2** has 2–5%, and **Tier 3** has 1–2%. The win rate is listed next to the tier, so a popular deck with a weak win rate is easy to spot.
+
+## Playtesting (simulator)
+
+Games are simulated with [deckgym-core](https://github.com/bcollazo/deckgym-core), a Rust Pokémon TCG Pocket engine. Its AI players are bots, so treat the win rates as a guide, not real ladder results.
+
+```bash
+scripts/setup_sim.sh    # one time: clone + build into vendor/ (needs Rust)
+vendor/deckgym-core/target/release/deckgym simulate decks/mine/my-deck.txt decks/meta/ --num 2000
+```
+
+The deck files use the format `N Card Name SET NUMBER`, with an `Energy: Type` line at the top.
