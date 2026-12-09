@@ -1,0 +1,7 @@
+{
+ "summary": "Reuniclus is an energy bank: every Psychic energy on it adds 30 HP, and Heavy Helmet takes 20 off each hit, so it walls the Active spot while giving up only 1 point per KO. Carbink's Glittering Gift adds 2 Psychic energy to the bench each turn. Mega Diancie ex finishes from the bench with Brilliant Storm: 40 + 20 for every Psychic energy on the board.",
+ "attackers": [{"name": "Reuniclus", "weight": 1.0}, {"name": "Mega Diancie ex", "weight": 0.8}],
+ "front": ["Reuniclus", "Carbink"],
+ "setup": ["Solosis", "Carbink"],
+ "bench_target": 3
+}
