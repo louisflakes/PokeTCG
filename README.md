@@ -114,6 +114,7 @@ Sampling noise alone (100 simulated games, 50–470 real games per pair) gives a
 - `setup`: Pokémon the deck wants on the board early.
 - `bench_target`: how many benched Pokémon the deck wants.
 - `scale`: how strongly the bot follows the plan (0 = plain bot).
+- `protect_ex` (default `true`): penalizes ending the turn with a Pokémon ex the opponent can knock out next turn. That's full weight if it's Active and their Active can do it, half if only their Bench can, and 35% for a damaged ex on our Bench (Cyrus/snipe risk). The cost is the ex's prize points × 6,000 (a point is 10,000 in the bot's score). It's what makes the bot retreat an ex, or bounce Mew ex with Budding Expeditioner. The threat estimate only counts attacks at most one energy short, at base damage +20 for weakness. It ignores damage-boosting text, abilities (Darkrai ex's Nightmare Aura) and end-of-turn tools (Deceptive Needle).
 
 A bad plan makes play worse: with every meta deck on its plan, calibration dropped. So plans are not the default pilot. Instead, every playtest runs a **pilot check**: our deck is played a second time with its plan against the same plain-bot field. If the plan pilot wins clearly more (beyond noise), the plain bot is underrating the deck, which is the "weird deck gets kneecapped" case. Then read the replays to decide which pilot plays it like a person would.
 

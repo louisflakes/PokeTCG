@@ -189,3 +189,65 @@ fn main() {
     }
     fs::write(&args.out, serde_json::to_string(&out).unwrap()).unwrap();
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use deckgym::actions::SimpleAction;
+    use deckgym::models::{EnergyType, PlayedCard};
+    use deckgym::players::RandomPlayer;
+    use deckgym::Game;
+
+    fn card(line: &str) -> deckgym::models::Card {
+        Deck::from_string(line).unwrap().cards[0].clone()
+    }
+
+    /// Mew ex is Active at 70/130 and Hoopa ex can Dynamite Punch it for 120 next turn. Plays
+    /// our turn with the given bot and returns the actions it took.
+    fn play_turn(bot: Bot) -> Vec<String> {
+        let path = Path::new("../decks/mine/reuniclus-mew-bank.txt");
+        let (deck, plan) = load(path, 1.0);
+        let opp = Deck::from_file("../decks/meta/hoopa-ex-mega-absol-ex.txt").unwrap();
+        let compiled = Arc::new(CompiledPlan::new(plan, &deck));
+        let players: Vec<Box<dyn Player>> = vec![
+            make_player(deck.clone(), compiled.clone(), bot, 4),
+            Box::new(RandomPlayer { deck: opp.clone() }),
+        ];
+        let mut game = Game::new(players, 7);
+        game.play_until_stable();
+        let mut state = game.get_state_clone();
+        let mut mew = PlayedCard::from_card(&card("1 Mew ex C1 57")).with_remaining_hp(70);
+        mew.attached_energy = vec![EnergyType::Psychic];
+        let mut reuniclus = PlayedCard::from_card(&card("1 Reuniclus B1a 34"));
+        reuniclus.attached_energy = vec![EnergyType::Psychic, EnergyType::Psychic];
+        let diancie = PlayedCard::from_card(&card("1 Mega Diancie ex B3b 32"));
+        let mut hoopa = PlayedCard::from_card(&card("1 Hoopa ex B4 103"));
+        hoopa.attached_energy = vec![EnergyType::Darkness; 3];
+        state.set_board(vec![mew, reuniclus, diancie], vec![hoopa]);
+        state.hands[0] = vec![card("1 Budding Expeditioner A1a 66"), card("1 Professor's Research P-A 7")];
+        state.current_player = 0;
+        state.turn_count = 6;
+        let players: Vec<Box<dyn Player>> = vec![
+            make_player(deck, compiled, bot, 4),
+            Box::new(RandomPlayer { deck: opp }),
+        ];
+        let mut game = Game::from_state(state, players, 7);
+        let mut taken = vec![];
+        while game.get_state_clone().current_player == 0 && game.get_state_clone().turn_count == 6 {
+            let action = game.play_tick();
+            taken.push(format!("{:?}", action.action));
+            if matches!(action.action, SimpleAction::EndTurn) || taken.len() > 30 {
+                break;
+            }
+        }
+        taken
+    }
+
+    #[test]
+    fn plan_bot_bounces_mew_at_risk() {
+        let plan = play_turn(Bot::Plan);
+        let base = play_turn(Bot::Base);
+        println!("plan bot: {plan:?}\nplain bot: {base:?}");
+        assert!(plan.iter().any(|a| a.contains("Budding Expeditioner")), "plan bot kept Mew Active");
+    }
+}

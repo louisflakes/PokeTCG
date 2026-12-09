@@ -48,9 +48,17 @@ pub struct Plan {
     /// Multiplier on every plan bonus. 0 turns the plan off (plain e3 bot).
     #[serde(default = "one")]
     pub scale: f64,
+    /// Penalize ending the turn with a Pokémon ex Active that the opponent can knock out next
+    /// turn, so the bot retreats it or bounces it (e.g. Budding Expeditioner on Mew ex).
+    #[serde(default = "yes")]
+    pub protect_ex: bool,
     /// Set by the loader: true when generated automatically.
     #[serde(default)]
     pub auto: bool,
+}
+
+fn yes() -> bool {
+    true
 }
 
 /// Bonus weights, in the units of deckgym's baseline value function (1 prize point = 10,000;
@@ -61,6 +69,46 @@ const PRESENCE_W: f64 = 150.0; // attacker line on the board
 const SETUP_W: f64 = 120.0; // each setup Pokémon on the board
 const FRONT_W: f64 = 300.0; // a front Pokémon is Active while an attacker builds on the bench
 const BENCH_W: f64 = 60.0; // per benched Pokémon, up to bench_target
+const RISK_W: f64 = 6000.0; // per prize point of an ex left Active that can be knocked out next turn
+
+/// Prize points the opponent gets for knocking out this Pokémon.
+pub fn ko_points(pc: &PlayedCard) -> u8 {
+    let name = pc.get_name();
+    if name.starts_with("Mega ") {
+        3
+    } else if name.ends_with(" ex") {
+        2
+    } else {
+        1
+    }
+}
+
+/// Highest damage the opponent's Active, and separately their Bench, could deal to `target`
+/// next turn: attacks at most one energy short (one attach per turn), base damage plus +20 for
+/// weakness. Damage modifiers in attack text and tools like Eviolite are ignored.
+pub fn threat_damage(state: &State, me: usize, target: &PlayedCard) -> (u32, u32) {
+    let weakness = match &target.card {
+        Card::Pokemon(p) => p.weakness,
+        Card::Trainer(_) => None,
+    };
+    let (mut active, mut bench) = (0, 0);
+    for (pos, slot) in state.in_play_pokemon[1 - me].iter().enumerate() {
+        let Some(pc) = slot else { continue };
+        let Card::Pokemon(p) = &pc.card else { continue };
+        for atk in &p.attacks {
+            if atk.fixed_damage == 0 || missing_energy(&pc.attached_energy, &atk.energy_required) > 1 {
+                continue;
+            }
+            let dmg = atk.fixed_damage + if weakness == Some(p.energy_type) { 20 } else { 0 };
+            if pos == 0 {
+                active = active.max(dmg);
+            } else {
+                bench = bench.max(dmg);
+            }
+        }
+    }
+    (active, bench)
+}
 
 #[derive(Debug, Clone)]
 struct Line {
@@ -158,6 +206,7 @@ pub fn auto_plan(deck: &Deck) -> Plan {
         setup: vec![],
         bench_target: 3,
         scale: 1.0,
+        protect_ex: true,
         auto: true,
     }
 }
@@ -255,7 +304,41 @@ impl CompiledPlan {
                 }
             }
         }
-        b * self.plan.scale
+        b * self.plan.scale - self.risk_penalty(state, me)
+    }
+
+    /// Expected prize points lost to Pokémon ex the opponent can knock out next turn, in
+    /// value-function units. Our Active counts fully if their Active can do it, half if only their
+    /// Bench can. A damaged ex on our Bench counts 35%, since it can be pulled up (Cyrus) or sniped.
+    pub fn risk_penalty(&self, state: &State, me: usize) -> f64 {
+        if !self.plan.protect_ex || state.winner.is_some() {
+            return 0.0;
+        }
+        let mut lost = 0.0;
+        for (pos, slot) in state.in_play_pokemon[me].iter().enumerate() {
+            let Some(pc) = slot else { continue };
+            let points = ko_points(pc);
+            if points < 2 {
+                continue;
+            }
+            let hp = pc.get_remaining_hp();
+            let (from_active, from_bench) = threat_damage(state, me, pc);
+            let p = if pos == 0 {
+                if from_active >= hp {
+                    1.0
+                } else if from_bench >= hp {
+                    0.5
+                } else {
+                    0.0
+                }
+            } else if pc.public_details().damage > 0 && from_active.max(from_bench) >= hp {
+                0.35
+            } else {
+                0.0
+            };
+            lost += points as f64 * p;
+        }
+        RISK_W * lost
     }
 }
 
