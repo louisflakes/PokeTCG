@@ -9,3 +9,4 @@ reports/.opponents/
 reports/replays/
 reports-cal-*.log
 reports/raw/
+.cache/

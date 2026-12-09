@@ -19,6 +19,9 @@ The user designs Pokémon TCG Pocket decks by describing them in plain language.
 8. Read 1-2 replays with `scripts/replay_summary.py` (especially from the worst matchup) to check whether losses come from the deck or from bot misplays. If the pilot check shows a significant gap, say which pilot looks right and why.
 9. Pilot choices are backed by `scripts/calibrate.py` (real Limitless head-to-heads in `decks/meta/index.json`). Re-run it after engine updates or a meta refresh before trusting old conclusions.
 
+## Sharing a deck
+- `python3 scripts/deck_image.py decks/mine/<slug>.txt --title "<Name>"` renders a card-grid image (`<slug>.jpg`) like the decklist images people share, and prints the text list. Send the image to the user with SendUserFile.
+
 ## Rules from the user
 - No paid services (no API key / LLM-per-move pilots). Everything runs locally.
 - Goal: "weird", unusual meta-adjacent decks. Metrics must be verifiable, so changes to the deck are tuned against them.
