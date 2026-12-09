@@ -1,0 +1,601 @@
+[
+ {
+  "code": "A1",
+  "series": "A",
+  "name": "Genetic Apex",
+  "names": {
+   "en": "Genetic Apex",
+   "fr": "Puissance Génétique",
+   "de": "Unschlagbare Gene",
+   "zh": "最強的基因",
+   "pt": "Dominação Genética",
+   "es": "Genes Formidables",
+   "it": "Geni Supremi",
+   "ja": "最強の遺伝子",
+   "ko": "최강의 유전자"
+  },
+  "releaseDate": "2024-10-30",
+  "packs": [
+   "Charizard",
+   "Mewtwo",
+   "Pikachu"
+  ],
+  "cardCount": 286
+ },
+ {
+  "code": "PROMO-A",
+  "series": "A",
+  "name": "Promo A",
+  "names": {
+   "en": "Promo A",
+   "fr": "Promo-A",
+   "de": "PROMO-A",
+   "es": "Promo-A",
+   "it": "Promo-A",
+   "pt": "Promo-A",
+   "ja": "PROMO-A",
+   "ko": "PROMO-A",
+   "zh": "PROMO-A"
+  },
+  "releaseDate": "2024-10-30",
+  "packs": [
+   "Vol. 1",
+   "Vol. 2",
+   "Vol. 3",
+   "Vol. 4",
+   "Vol. 5",
+   "Vol. 6",
+   "Vol. 7",
+   "Vol. 8",
+   "Vol. 9",
+   "Vol. 10",
+   "Vol. 11",
+   "Vol. 12",
+   "Vol. 13"
+  ],
+  "cardCount": 117
+ },
+ {
+  "code": "A1a",
+  "series": "A",
+  "name": "Mythical Island",
+  "names": {
+   "en": "Mythical Island",
+   "ja": "幻のいる島",
+   "fr": "L'Île Fabuleuse",
+   "de": "Mysteriöse Insel",
+   "es": "La Isla Singular",
+   "it": "L'Isola Misteriosa",
+   "pt": "Ilha Mítica",
+   "zh": "幻遊島",
+   "ko": "환상이 있는 섬"
+  },
+  "releaseDate": "2024-12-17",
+  "packs": [
+   "Mew"
+  ],
+  "cardCount": 86
+ },
+ {
+  "code": "A2",
+  "series": "A",
+  "name": "Space-Time Smackdown",
+  "names": {
+   "en": "Space-Time Smackdown",
+   "fr": "Choc Spatio-Temporel",
+   "de": "Kollision von Raum und Zeit",
+   "es": "Pugna Espaciotemporal",
+   "it": "Scontro Spaziotemporale",
+   "pt": "Embate do Tempo e Espaço",
+   "ja": "時空の激闘",
+   "ko": "시공의 격투",
+   "zh": "時空激鬥"
+  },
+  "releaseDate": "2025-01-29",
+  "packs": [
+   "Dialga",
+   "Palkia"
+  ],
+  "cardCount": 207
+ },
+ {
+  "code": "A2a",
+  "series": "A",
+  "name": "Triumphant Light",
+  "names": {
+   "en": "Triumphant Light",
+   "fr": "Lumière Triomphale",
+   "es": "Luz Triunfal",
+   "de": "Licht des Triumphs",
+   "it": "Luce Trionfale",
+   "pt": "Luz Triunfante",
+   "ja": "超克の光",
+   "ko": "초극의 빛",
+   "zh": "超克之光"
+  },
+  "releaseDate": "2025-02-28",
+  "packs": [
+   "Arceus"
+  ],
+  "cardCount": 96
+ },
+ {
+  "code": "A2b",
+  "series": "A",
+  "name": "Shining Revelry",
+  "names": {
+   "en": "Shining Revelry",
+   "fr": "Réjouissances Rayonnantes",
+   "de": "Glänzendes Festival",
+   "es": "Festival Brillante",
+   "it": "Tripudio Splendente",
+   "pt": "Festival Brilhante",
+   "ja": "シャイニングハイ",
+   "ko": "샤이닝 하이",
+   "zh": "嗨放異彩"
+  },
+  "releaseDate": "2025-03-27",
+  "packs": [
+   "Shining"
+  ],
+  "cardCount": 111
+ },
+ {
+  "code": "A3",
+  "series": "A",
+  "name": "Celestial Guardians",
+  "names": {
+   "en": "Celestial Guardians",
+   "fr": "Gardiens Astraux",
+   "de": "Hüter des Firmaments",
+   "es": "Guardianes Celestiales",
+   "it": "Guardiani Astrali",
+   "pt": "Guardiões Celestiais",
+   "ja": "双天の守護者",
+   "ko": "쌍천의 수호자",
+   "zh": "雙天之守護者"
+  },
+  "releaseDate": "2025-04-30",
+  "packs": [
+   "Lunala",
+   "Solgaleo"
+  ],
+  "cardCount": 239
+ },
+ {
+  "code": "A3a",
+  "series": "A",
+  "name": "Extradimensional Crisis",
+  "names": {
+   "en": "Extradimensional Crisis",
+   "fr": "Crise Interdimensionnelle",
+   "de": "Dimensionale Krise",
+   "es": "Crisis Dimensional",
+   "it": "Crisi Ultradimensionale",
+   "pt": "Crise Extradimensional",
+   "ja": "異次元クライシス",
+   "ko": "이차원 크라이시스",
+   "zh": "異次元危機"
+  },
+  "releaseDate": "2025-05-29",
+  "packs": [
+   "Extradimensional"
+  ],
+  "cardCount": 103
+ },
+ {
+  "code": "A3b",
+  "series": "A",
+  "name": "Eevee Grove",
+  "names": {
+   "en": "Eevee Grove",
+   "fr": "La Clairière d'Évoli",
+   "de": "Evoli-Hain",
+   "es": "Arboleda de Eevee",
+   "it": "Il Bosco di Eevee",
+   "pt": "Bosque dos Eevee",
+   "ja": "イーブイガーデン",
+   "ko": "이브이 가든",
+   "zh": "伊布花園"
+  },
+  "releaseDate": "2025-06-26",
+  "packs": [
+   "Eevee"
+  ],
+  "cardCount": 107
+ },
+ {
+  "code": "A4",
+  "series": "A",
+  "name": "Wisdom of Sea and Sky",
+  "names": {
+   "en": "Wisdom of Sea and Sky",
+   "fr": "Sagesse entre Ciel et Mer",
+   "de": "Weisheit von Meer und Himmel",
+   "es": "Saber Marino y Celeste",
+   "it": "La Via del Cielo e del Mare",
+   "pt": "Sabedoria dos Céus e Mares",
+   "ja": "空と海の導き",
+   "ko": "하늘과 바다의 인도",
+   "zh": "天與海的指引"
+  },
+  "releaseDate": "2025-07-30",
+  "packs": [
+   "Ho-Oh",
+   "Lugia"
+  ],
+  "cardCount": 241
+ },
+ {
+  "code": "A4a",
+  "series": "A",
+  "name": "Secluded Springs",
+  "names": {
+   "en": "Secluded Springs",
+   "fr": "Source Secrète",
+   "de": "Verborgene Quelle",
+   "es": "Manantial Oculto",
+   "it": "Sorgenti Recondite",
+   "pt": "Nascentes Reclusas",
+   "ja": "未知なる水域",
+   "ko": "미지의 수역",
+   "zh": "未知水域"
+  },
+  "releaseDate": "2025-08-28",
+  "packs": [
+   "Secluded"
+  ],
+  "cardCount": 105
+ },
+ {
+  "code": "A4b",
+  "series": "A",
+  "name": "Deluxe Pack: ex",
+  "names": {
+   "en": "Deluxe Pack: ex",
+   "fr": "Booster de Luxe ex",
+   "de": "Deluxepack-ex",
+   "es": "Sobre Deluxe ex",
+   "it": "Busta Deluxe ex",
+   "pt": "Pacote Deluxe ex",
+   "ja": "ハイクラスパックex",
+   "ko": "하이클래스팩 ex",
+   "zh": "高級擴充包 ex"
+  },
+  "releaseDate": "2025-09-30",
+  "packs": [
+   "Deluxe"
+  ],
+  "cardCount": 379
+ },
+ {
+  "code": "B1",
+  "series": "B",
+  "name": "Mega Rising",
+  "names": {
+   "en": "Mega Rising",
+   "fr": "Méga-Ascension",
+   "de": "Mega-Aufstieg",
+   "es": "Megaascenso",
+   "it": "Mega Ascesa",
+   "pt": "Mega Ascensão",
+   "ja": "メガライジング",
+   "ko": "메가라이징",
+   "zh": "超級崛起"
+  },
+  "releaseDate": "2025-10-30",
+  "packs": [
+   "Mega Altaria",
+   "Mega Blaziken",
+   "Mega Gyarados"
+  ],
+  "cardCount": 331
+ },
+ {
+  "code": "PROMO-B",
+  "series": "B",
+  "name": "Promo B",
+  "names": {
+   "en": "Promo B",
+   "fr": "Promo-B",
+   "de": "PROMO-B",
+   "es": "Promo-B",
+   "it": "Promo-B",
+   "pt": "Promo-B",
+   "ja": "PROMO-B",
+   "ko": "PROMO-B",
+   "zh": "PROMO-B"
+  },
+  "releaseDate": "2025-10-30",
+  "packs": [
+   "B Series Vol. 1",
+   "B Series Vol. 2",
+   "B Series Vol. 3",
+   "B Series Vol. 4",
+   "B Series Vol. 5",
+   "B Series Vol. 6",
+   "B Series Vol. 7",
+   "B Series Vol. 8",
+   "B Series Vol. 9",
+   "B Series Vol. 10",
+   "B Series Vol. 11",
+   "B Series Vol. 12",
+   "B Series Vol. 13"
+  ],
+  "cardCount": 103
+ },
+ {
+  "code": "B1a",
+  "series": "B",
+  "name": "Crimson Blaze",
+  "names": {
+   "en": "Crimson Blaze",
+   "fr": "Embrasement Écarlate",
+   "de": "Feuerrote Flammen",
+   "es": "Fuego Carmesí",
+   "it": "Fiamme Cremisi",
+   "pt": "Chama Carmesim",
+   "ja": "紅蓮ブレイズ",
+   "ko": "홍련 블레이즈",
+   "zh": "紅蓮烈焰"
+  },
+  "releaseDate": "2025-12-17",
+  "packs": [
+   "Crimson Blaze"
+  ],
+  "cardCount": 103
+ },
+ {
+  "code": "B2",
+  "series": "B",
+  "name": "Fantastical Parade",
+  "names": {
+   "en": "Fantastical Parade",
+   "fr": "Parade Onirique",
+   "de": "Traumhafte Parade",
+   "es": "Desfile de Ensueño",
+   "it": "Parata Fantasmagorica",
+   "pt": "Desfile Onírico",
+   "ja": "夢幻パレード",
+   "ko": "몽환 퍼레이드",
+   "zh": "幻夢遊行"
+  },
+  "releaseDate": "2026-01-29",
+  "packs": [
+   "Gardevoir"
+  ],
+  "cardCount": 234
+ },
+ {
+  "code": "B2a",
+  "series": "B",
+  "name": "Paldean Wonders",
+  "names": {
+   "en": "Paldean Wonders",
+   "fr": "Merveilles de Paldea",
+   "de": "Wundervolles Paldea",
+   "es": "Encantos de Paldea",
+   "it": "Meraviglie di Paldea",
+   "pt": "Maravilhas de Paldea",
+   "ja": "パルデアワンダー",
+   "ko": "팔데아 원더",
+   "zh": "帕底亞驚奇"
+  },
+  "releaseDate": "2026-02-26",
+  "packs": [
+   "Paldean"
+  ],
+  "cardCount": 131
+ },
+ {
+  "code": "B2b",
+  "series": "B",
+  "name": "Mega Shine",
+  "names": {
+   "en": "Mega Shine",
+   "fr": "Méga-Rayonnement",
+   "de": "Mega-Schillern",
+   "es": "Megavariocolor",
+   "it": "Mega Splendore",
+   "pt": "Mega Brilho",
+   "ja": "シャイニングメガ",
+   "ko": "샤이닝 메가",
+   "zh": "超級異彩"
+  },
+  "releaseDate": "2026-03-26",
+  "packs": [
+   "Mega Shine"
+  ],
+  "cardCount": 117
+ },
+ {
+  "code": "B3",
+  "series": "B",
+  "name": "Pulsing Aura",
+  "names": {
+   "en": "Pulsing Aura",
+   "fr": "Aura Palpitante",
+   "de": "Pulsierende Aura",
+   "es": "Aura Pulsante",
+   "it": "Aura Pulsante",
+   "pt": "Aura Pulsante",
+   "ja": "波動ビート",
+   "ko": "파동 비트",
+   "zh": "波導奏動"
+  },
+  "releaseDate": "2026-04-28",
+  "packs": [
+   "Pulsing Aura"
+  ],
+  "cardCount": 234
+ },
+ {
+  "code": "B3a",
+  "series": "B",
+  "name": "Paradox Drive",
+  "names": {
+   "en": "Paradox Drive",
+   "fr": "Propulsion Paradoxe",
+   "de": "Paradoxansturm",
+   "es": "Impulso Paradójico",
+   "it": "Assalto dei Paradossi",
+   "pt": "Impulso Paradoxal",
+   "ja": "進撃パラドックス",
+   "ko": "진격 패러독스",
+   "zh": "進擊悖謬"
+  },
+  "releaseDate": "2026-05-28",
+  "packs": [
+   "Paradox Drive"
+  ],
+  "cardCount": 109
+ },
+ {
+  "code": "B3b",
+  "series": "B",
+  "name": "Everyday Wonders",
+  "names": {
+   "en": "Everyday Wonders",
+   "fr": "Jours Heureux",
+   "de": "Wunder des Alltags",
+   "es": "Maravillas Cotidianas",
+   "it": "Giorni Giocondi",
+   "pt": "Encantos Cotidianos",
+   "ja": "ミラクルデイズ",
+   "ko": "미라클 데이즈",
+   "zh": "奇跡日常"
+  },
+  "releaseDate": "2026-06-30",
+  "packs": [
+   "Everyday Wonders"
+  ],
+  "cardCount": 106
+ },
+ {
+  "code": "B4",
+  "series": "B",
+  "name": "Ruler of the Skies",
+  "names": {
+   "en": "Ruler of the Skies",
+   "fr": "Domination Céleste",
+   "de": "Herrscher der Lüfte",
+   "es": "Dominador de los Cielos",
+   "it": "Sovrano dei Cieli",
+   "pt": "Mestre dos Céus",
+   "ja": "天空の支配者",
+   "ko": "천공의 지배자",
+   "zh": "天空主宰"
+  },
+  "releaseDate": "2026-07-30",
+  "packs": [
+   "Ruler of the Skies"
+  ],
+  "cardCount": 233
+ },
+ {
+  "code": "B4a",
+  "series": "B",
+  "name": "Team Rocket’s Ambition",
+  "names": {
+   "en": "Team Rocket’s Ambition",
+   "fr": "L’Ambition de la Team Rocket",
+   "de": "Team Rockets Pläne",
+   "es": "La Ambición del Team Rocket",
+   "it": "I Loschi Piani del Team Rocket",
+   "pt": "Ambições da Equipe Rocket",
+   "ja": "ロケット団の野望",
+   "ko": "로켓단의 야망",
+   "zh": "火箭隊的野心"
+  },
+  "releaseDate": "2026-08-27",
+  "packs": [
+   "Team Rocket"
+  ],
+  "cardCount": 110
+ },
+ {
+  "code": "B4b",
+  "series": "B",
+  "name": "Deluxe Pack: Mega",
+  "names": {
+   "en": "Deluxe Pack: Mega",
+   "fr": "Booster de Luxe Méga",
+   "de": "Deluxepack: Mega",
+   "es": "Sobre Deluxe Mega",
+   "it": "Busta Deluxe Mega",
+   "pt": "Pacote Deluxe Mega",
+   "ja": "ハイクラスパックMEGA",
+   "ko": "하이클래스팩 MEGA",
+   "zh": "高級擴充包 MEGA"
+  },
+  "releaseDate": "2026-09-30",
+  "packs": [
+   "Deluxe Pack Mega"
+  ],
+  "cardCount": 429
+ },
+ {
+  "code": "C1",
+  "series": "C",
+  "name": "Dual Fusion",
+  "names": {
+   "en": "Dual Fusion",
+   "fr": "Fusion Double",
+   "de": "Duale Fusion",
+   "es": "Fusión Dual",
+   "it": "Fusione Duale",
+   "pt": "Fusão Dupla",
+   "ja": "デュアルフュージョン",
+   "ko": "듀얼 퓨전",
+   "zh": "雙元融合"
+  },
+  "releaseDate": "2026-10-29",
+  "packs": [
+   "Dual Fusion Mega Mewtwo X",
+   "Dual Fusion Pikachu"
+  ],
+  "cardCount": 217
+ },
+ {
+  "code": "PROMO-C",
+  "series": "C",
+  "name": "Promo C",
+  "names": {
+   "en": "Promo C",
+   "fr": "Promo-C",
+   "de": "PROMO-C",
+   "es": "Promo-C",
+   "it": "Promo-C",
+   "pt": "Promo-C",
+   "ja": "PROMO-C",
+   "ko": "PROMO-C",
+   "zh": "PROMO-C"
+  },
+  "releaseDate": "2026-10-29",
+  "packs": [
+   "C Series Vol. 1"
+  ],
+  "cardCount": 13
+ },
+ {
+  "code": "SP1",
+  "series": "Special",
+  "name": "Special Pack: First Partners",
+  "names": {
+   "en": "Special Pack: First Partners",
+   "fr": "Premiers Partenaires",
+   "de": "Erste Partner",
+   "es": "Primeros Compañeros",
+   "it": "Primi Amici",
+   "pt": "Parceiros Iniciais",
+   "ja": "はじまりのパートナー",
+   "ko": "첫 파트너",
+   "zh": "最初的夥伴"
+  },
+  "releaseDate": "2026-10-29",
+  "packs": [
+   "First Partners"
+  ],
+  "cardCount": 30
+ }
+]

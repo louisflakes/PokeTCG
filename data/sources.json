@@ -1,0 +1,10 @@
+{
+ "flibustier/pokemon-tcg-pocket-database": {
+  "commit": "bd3ee91d204daf94b490b6fb182b2d19ad298fce",
+  "license": "MIT"
+ },
+ "bcollazo/deckgym-core": {
+  "commit": "8dc60b00468552c246d3a0cc64c34cc81e94875a",
+  "license": "AGPL-3.0"
+ }
+}
