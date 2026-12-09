@@ -6,7 +6,7 @@ Energy: Psychic
 2 Rare Candy A3 144
 2 Poké Ball P-A 5
 2 Eviolite C1 123
-1 Heavy Helmet B1 219
+1 X Speed P-A 2
 1 Peculiar Plaza B2 155
 2 Budding Expeditioner A1a 66
 2 Professor's Research P-A 7
