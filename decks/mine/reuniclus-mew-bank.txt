@@ -10,5 +10,5 @@ Energy: Psychic
 1 Peculiar Plaza B2 155
 2 Budding Expeditioner A1a 66
 2 Professor's Research P-A 7
-1 Copycat B1 225
+1 Juliana B3a 71
 1 Lyra A4 157
