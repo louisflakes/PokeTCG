@@ -74,8 +74,13 @@ Tiers mean how often you will meet the deck: **Tier 1** has 5% meta share or mor
 Games are simulated with [deckgym-core](https://github.com/bcollazo/deckgym-core), a Rust Pokémon TCG Pocket engine. Its AI players are bots, so treat the win rates as a guide, not real ladder results.
 
 ```bash
-scripts/setup_sim.sh    # one time: clone + build into vendor/ (needs Rust)
-vendor/deckgym-core/target/release/deckgym simulate decks/mine/my-deck.txt decks/meta/ --num 2000
+scripts/setup_sim.sh                                    # one time: clone + build into vendor/ (needs Rust)
+python3 scripts/playtest.py decks/mine/my-deck.txt      # vs every meta deck, report by tier
+python3 scripts/playtest.py decks/mine/my-deck.txt --tier 1 -n 500
 ```
+
+`playtest.py` plays your deck against each meta deck. Both sides use the same bot, by default `e3` (it looks three moves ahead). A coin flip decides who goes first. The report gives each matchup's win rate with a ±95% margin, each tier's win rate weighted by meta share, and the best and worst matchups. It is saved to `reports/`.
+
+The bots are weaker than strong human players, so compare decks under the same settings rather than reading the numbers as absolute. For example, Mega Altaria ex/Espeon wins 54% on Limitless but about 47% in simulation.
 
 The deck files use the format `N Card Name SET NUMBER`, with an `Energy: Type` line at the top.
