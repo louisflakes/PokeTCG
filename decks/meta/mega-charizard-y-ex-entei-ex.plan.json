@@ -1,0 +1,25 @@
+{
+ "summary": "Entei ex holds the Active spot, drawing with Legendary Pulse and hitting with Blazing Beatdown, while Charmander evolves on the bench. Charmeleon's Ignition speeds up Fire energy, and Mega Charizard Y ex closes games with 250-damage Crimson Dive.",
+ "attackers": [
+  {
+   "name": "Mega Charizard Y ex",
+   "weight": 1.0
+  },
+  {
+   "name": "Entei ex",
+   "weight": 0.7
+  },
+  {
+   "name": "Charizard",
+   "weight": 0.4
+  }
+ ],
+ "front": [
+  "Entei ex"
+ ],
+ "setup": [
+  "Charmander",
+  "Charmeleon"
+ ],
+ "bench_target": 2
+}

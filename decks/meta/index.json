@@ -27,7 +27,198 @@
     "fire"
    ],
    "file": "decks/meta/mega-charizard-y-ex-entei-ex.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 1046,
+     "wins": 510,
+     "losses": 510,
+     "ties": 26,
+     "winRate": 48.76
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 570,
+     "wins": 232,
+     "losses": 325,
+     "ties": 13,
+     "winRate": 40.7
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 492,
+     "wins": 148,
+     "losses": 327,
+     "ties": 17,
+     "winRate": 30.08
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 468,
+     "wins": 217,
+     "losses": 244,
+     "ties": 7,
+     "winRate": 46.37
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 403,
+     "wins": 188,
+     "losses": 203,
+     "ties": 12,
+     "winRate": 46.65
+    },
+    "magnezone-miraidon-ex": {
+     "games": 383,
+     "wins": 205,
+     "losses": 173,
+     "ties": 5,
+     "winRate": 53.52
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 365,
+     "wins": 198,
+     "losses": 166,
+     "ties": 1,
+     "winRate": 54.25
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 319,
+     "wins": 181,
+     "losses": 134,
+     "ties": 4,
+     "winRate": 56.74
+    },
+    "umbreon-hydreigon": {
+     "games": 312,
+     "wins": 160,
+     "losses": 150,
+     "ties": 2,
+     "winRate": 51.28
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 210,
+     "wins": 88,
+     "losses": 114,
+     "ties": 8,
+     "winRate": 41.9
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 208,
+     "wins": 107,
+     "losses": 96,
+     "ties": 5,
+     "winRate": 51.44
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 208,
+     "wins": 85,
+     "losses": 118,
+     "ties": 5,
+     "winRate": 40.87
+    },
+    "giratina-ex-dragonair": {
+     "games": 190,
+     "wins": 98,
+     "losses": 84,
+     "ties": 8,
+     "winRate": 51.58
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 178,
+     "wins": 95,
+     "losses": 78,
+     "ties": 5,
+     "winRate": 53.37
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 161,
+     "wins": 97,
+     "losses": 61,
+     "ties": 3,
+     "winRate": 60.25
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 1,
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    },
+    "entei-ex-charizard": {
+     "games": 146,
+     "wins": 68,
+     "losses": 75,
+     "ties": 3,
+     "winRate": 46.58
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 141,
+     "wins": 66,
+     "losses": 74,
+     "ties": 1,
+     "winRate": 46.81
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 137,
+     "wins": 85,
+     "losses": 50,
+     "ties": 2,
+     "winRate": 62.04
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 101,
+     "wins": 36,
+     "losses": 63,
+     "ties": 2,
+     "winRate": 35.64
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 99,
+     "wins": 45,
+     "losses": 47,
+     "ties": 7,
+     "winRate": 45.45
+    },
+    "miraidon-ex-magnezone": {
+     "games": 95,
+     "wins": 44,
+     "losses": 51,
+     "ties": 0,
+     "winRate": 46.32
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 95,
+     "wins": 37,
+     "losses": 58,
+     "ties": 0,
+     "winRate": 38.95
+    },
+    "lopunny-raboot": {
+     "games": 90,
+     "wins": 47,
+     "losses": 42,
+     "ties": 1,
+     "winRate": 52.22
+    },
+    "pikachu-ex-pawmot": {
+     "games": 1,
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 74,
+     "wins": 21,
+     "losses": 50,
+     "ties": 3,
+     "winRate": 28.38
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 67,
+     "wins": 19,
+     "losses": 46,
+     "ties": 2,
+     "winRate": 28.36
+    }
+   }
   },
   {
    "rank": 2,
@@ -48,7 +239,198 @@
     "darkness"
    ],
    "file": "decks/meta/hoopa-ex-mega-absol-ex.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 570,
+     "wins": 325,
+     "losses": 232,
+     "ties": 13,
+     "winRate": 57.02
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 480,
+     "wins": 236,
+     "losses": 236,
+     "ties": 8,
+     "winRate": 49.17
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 334,
+     "wins": 184,
+     "losses": 144,
+     "ties": 6,
+     "winRate": 55.09
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 320,
+     "wins": 211,
+     "losses": 103,
+     "ties": 6,
+     "winRate": 65.94
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 291,
+     "wins": 65,
+     "losses": 223,
+     "ties": 3,
+     "winRate": 22.34
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 276,
+     "wins": 156,
+     "losses": 111,
+     "ties": 9,
+     "winRate": 56.52
+    },
+    "magnezone-miraidon-ex": {
+     "games": 268,
+     "wins": 103,
+     "losses": 160,
+     "ties": 5,
+     "winRate": 38.43
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 267,
+     "wins": 116,
+     "losses": 149,
+     "ties": 2,
+     "winRate": 43.45
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 149,
+     "wins": 91,
+     "losses": 54,
+     "ties": 4,
+     "winRate": 61.07
+    },
+    "umbreon-hydreigon": {
+     "games": 143,
+     "wins": 89,
+     "losses": 52,
+     "ties": 2,
+     "winRate": 62.24
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 129,
+     "wins": 68,
+     "losses": 58,
+     "ties": 3,
+     "winRate": 52.71
+    },
+    "entei-ex-charizard": {
+     "games": 118,
+     "wins": 64,
+     "losses": 52,
+     "ties": 2,
+     "winRate": 54.24
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 117,
+     "wins": 68,
+     "losses": 44,
+     "ties": 5,
+     "winRate": 58.12
+    },
+    "giratina-ex-dragonair": {
+     "games": 109,
+     "wins": 80,
+     "losses": 27,
+     "ties": 2,
+     "winRate": 73.39
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 108,
+     "wins": 75,
+     "losses": 29,
+     "ties": 4,
+     "winRate": 69.44
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 101,
+     "wins": 29,
+     "losses": 71,
+     "ties": 1,
+     "winRate": 28.71
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 82,
+     "wins": 33,
+     "losses": 48,
+     "ties": 1,
+     "winRate": 40.24
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 81,
+     "wins": 58,
+     "losses": 23,
+     "ties": 0,
+     "winRate": 71.6
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 78,
+     "wins": 33,
+     "losses": 41,
+     "ties": 4,
+     "winRate": 42.31
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 73,
+     "wins": 28,
+     "losses": 44,
+     "ties": 1,
+     "winRate": 38.36
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 66,
+     "wins": 39,
+     "losses": 26,
+     "ties": 1,
+     "winRate": 59.09
+    },
+    "pikachu-ex-pawmot": {
+     "games": 1,
+     "wins": 0,
+     "losses": 1,
+     "ties": 0,
+     "winRate": 0.0
+    },
+    "miraidon-ex-magnezone": {
+     "games": 48,
+     "wins": 24,
+     "losses": 22,
+     "ties": 2,
+     "winRate": 50.0
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 46,
+     "wins": 29,
+     "losses": 17,
+     "ties": 0,
+     "winRate": 63.04
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 44,
+     "wins": 25,
+     "losses": 19,
+     "ties": 0,
+     "winRate": 56.82
+    },
+    "lopunny-raboot": {
+     "games": 34,
+     "wins": 19,
+     "losses": 15,
+     "ties": 0,
+     "winRate": 55.88
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 30,
+     "wins": 19,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 63.33
+    }
+   }
   },
   {
    "rank": 3,
@@ -69,7 +451,198 @@
     "water"
    ],
    "file": "decks/meta/suicune-ex-baxcalibur.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 492,
+     "wins": 327,
+     "losses": 148,
+     "ties": 17,
+     "winRate": 66.46
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 364,
+     "wins": 174,
+     "losses": 174,
+     "ties": 16,
+     "winRate": 47.8
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 334,
+     "wins": 144,
+     "losses": 184,
+     "ties": 6,
+     "winRate": 43.11
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 261,
+     "wins": 115,
+     "losses": 139,
+     "ties": 7,
+     "winRate": 44.06
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 242,
+     "wins": 72,
+     "losses": 165,
+     "ties": 5,
+     "winRate": 29.75
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 230,
+     "wins": 96,
+     "losses": 125,
+     "ties": 9,
+     "winRate": 41.74
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 218,
+     "wins": 84,
+     "losses": 131,
+     "ties": 3,
+     "winRate": 38.53
+    },
+    "magnezone-miraidon-ex": {
+     "games": 213,
+     "wins": 98,
+     "losses": 110,
+     "ties": 5,
+     "winRate": 46.01
+    },
+    "umbreon-hydreigon": {
+     "games": 188,
+     "wins": 123,
+     "losses": 61,
+     "ties": 4,
+     "winRate": 65.43
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 129,
+     "wins": 58,
+     "losses": 70,
+     "ties": 1,
+     "winRate": 44.96
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 125,
+     "wins": 86,
+     "losses": 34,
+     "ties": 5,
+     "winRate": 68.8
+    },
+    "giratina-ex-dragonair": {
+     "games": 123,
+     "wins": 54,
+     "losses": 68,
+     "ties": 1,
+     "winRate": 43.9
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 114,
+     "wins": 54,
+     "losses": 56,
+     "ties": 4,
+     "winRate": 47.37
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 110,
+     "wins": 66,
+     "losses": 42,
+     "ties": 2,
+     "winRate": 60.0
+    },
+    "entei-ex-charizard": {
+     "games": 102,
+     "wins": 56,
+     "losses": 41,
+     "ties": 5,
+     "winRate": 54.9
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 83,
+     "wins": 29,
+     "losses": 53,
+     "ties": 1,
+     "winRate": 34.94
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 81,
+     "wins": 47,
+     "losses": 32,
+     "ties": 2,
+     "winRate": 58.02
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 74,
+     "wins": 28,
+     "losses": 43,
+     "ties": 3,
+     "winRate": 37.84
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 71,
+     "wins": 30,
+     "losses": 40,
+     "ties": 1,
+     "winRate": 42.25
+    },
+    "lopunny-raboot": {
+     "games": 55,
+     "wins": 40,
+     "losses": 14,
+     "ties": 1,
+     "winRate": 72.73
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 52,
+     "wins": 28,
+     "losses": 24,
+     "ties": 0,
+     "winRate": 53.85
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 48,
+     "wins": 30,
+     "losses": 18,
+     "ties": 0,
+     "winRate": 62.5
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 45,
+     "wins": 18,
+     "losses": 27,
+     "ties": 0,
+     "winRate": 40.0
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 43,
+     "wins": 26,
+     "losses": 16,
+     "ties": 1,
+     "winRate": 60.47
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 43,
+     "wins": 25,
+     "losses": 17,
+     "ties": 1,
+     "winRate": 58.14
+    },
+    "pikachu-ex-pawmot": {
+     "games": 1,
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    },
+    "miraidon-ex-magnezone": {
+     "games": 40,
+     "wins": 19,
+     "losses": 21,
+     "ties": 0,
+     "winRate": 47.5
+    }
+   }
   },
   {
    "rank": 4,
@@ -90,7 +663,198 @@
     "psychic"
    ],
    "file": "decks/meta/mega-altaria-ex-espeon.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 468,
+     "wins": 244,
+     "losses": 217,
+     "ties": 7,
+     "winRate": 52.14
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 320,
+     "wins": 103,
+     "losses": 211,
+     "ties": 6,
+     "winRate": 32.19
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 261,
+     "wins": 139,
+     "losses": 115,
+     "ties": 7,
+     "winRate": 53.26
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 258,
+     "wins": 122,
+     "losses": 122,
+     "ties": 14,
+     "winRate": 47.29
+    },
+    "magnezone-miraidon-ex": {
+     "games": 1,
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 196,
+     "wins": 117,
+     "losses": 70,
+     "ties": 9,
+     "winRate": 59.69
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 183,
+     "wins": 119,
+     "losses": 61,
+     "ties": 3,
+     "winRate": 65.03
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 177,
+     "wins": 68,
+     "losses": 105,
+     "ties": 4,
+     "winRate": 38.42
+    },
+    "umbreon-hydreigon": {
+     "games": 130,
+     "wins": 94,
+     "losses": 35,
+     "ties": 1,
+     "winRate": 72.31
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 130,
+     "wins": 74,
+     "losses": 53,
+     "ties": 3,
+     "winRate": 56.92
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 100,
+     "wins": 36,
+     "losses": 62,
+     "ties": 2,
+     "winRate": 36.0
+    },
+    "entei-ex-charizard": {
+     "games": 98,
+     "wins": 51,
+     "losses": 46,
+     "ties": 1,
+     "winRate": 52.04
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 91,
+     "wins": 48,
+     "losses": 41,
+     "ties": 2,
+     "winRate": 52.75
+    },
+    "giratina-ex-dragonair": {
+     "games": 79,
+     "wins": 40,
+     "losses": 36,
+     "ties": 3,
+     "winRate": 50.63
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 77,
+     "wins": 47,
+     "losses": 27,
+     "ties": 3,
+     "winRate": 61.04
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 76,
+     "wins": 32,
+     "losses": 38,
+     "ties": 6,
+     "winRate": 42.11
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 71,
+     "wins": 23,
+     "losses": 43,
+     "ties": 5,
+     "winRate": 32.39
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 62,
+     "wins": 23,
+     "losses": 39,
+     "ties": 0,
+     "winRate": 37.1
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 60,
+     "wins": 41,
+     "losses": 17,
+     "ties": 2,
+     "winRate": 68.33
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 60,
+     "wins": 34,
+     "losses": 22,
+     "ties": 4,
+     "winRate": 56.67
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 1,
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 45,
+     "wins": 24,
+     "losses": 21,
+     "ties": 0,
+     "winRate": 53.33
+    },
+    "pikachu-ex-pawmot": {
+     "games": 1,
+     "wins": 0,
+     "losses": 1,
+     "ties": 0,
+     "winRate": 0.0
+    },
+    "lopunny-raboot": {
+     "games": 32,
+     "wins": 24,
+     "losses": 8,
+     "ties": 0,
+     "winRate": 75.0
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 30,
+     "wins": 19,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 63.33
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 26,
+     "wins": 18,
+     "losses": 8,
+     "ties": 0,
+     "winRate": 69.23
+    },
+    "miraidon-ex-magnezone": {
+     "games": 26,
+     "wins": 11,
+     "losses": 15,
+     "ties": 0,
+     "winRate": 42.31
+    }
+   }
   },
   {
    "rank": 5,
@@ -111,7 +875,198 @@
     "lightning"
    ],
    "file": "decks/meta/magnezone-miraidon-ex.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 383,
+     "wins": 173,
+     "losses": 205,
+     "ties": 5,
+     "winRate": 45.17
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 268,
+     "wins": 160,
+     "losses": 103,
+     "ties": 5,
+     "winRate": 59.7
+    },
+    "magnezone-miraidon-ex": {
+     "games": 234,
+     "wins": 113,
+     "losses": 113,
+     "ties": 8,
+     "winRate": 48.29
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 222,
+     "wins": 88,
+     "losses": 127,
+     "ties": 7,
+     "winRate": 39.64
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 213,
+     "wins": 110,
+     "losses": 98,
+     "ties": 5,
+     "winRate": 51.64
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 191,
+     "wins": 107,
+     "losses": 79,
+     "ties": 5,
+     "winRate": 56.02
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 173,
+     "wins": 152,
+     "losses": 21,
+     "ties": 0,
+     "winRate": 87.86
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 1,
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    },
+    "umbreon-hydreigon": {
+     "games": 114,
+     "wins": 49,
+     "losses": 63,
+     "ties": 2,
+     "winRate": 42.98
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 105,
+     "wins": 33,
+     "losses": 69,
+     "ties": 3,
+     "winRate": 31.43
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 76,
+     "wins": 60,
+     "losses": 15,
+     "ties": 1,
+     "winRate": 78.95
+    },
+    "entei-ex-charizard": {
+     "games": 76,
+     "wins": 26,
+     "losses": 47,
+     "ties": 3,
+     "winRate": 34.21
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 73,
+     "wins": 48,
+     "losses": 23,
+     "ties": 2,
+     "winRate": 65.75
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 72,
+     "wins": 36,
+     "losses": 32,
+     "ties": 4,
+     "winRate": 50.0
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 70,
+     "wins": 52,
+     "losses": 18,
+     "ties": 0,
+     "winRate": 74.29
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 70,
+     "wins": 44,
+     "losses": 26,
+     "ties": 0,
+     "winRate": 62.86
+    },
+    "giratina-ex-dragonair": {
+     "games": 70,
+     "wins": 32,
+     "losses": 38,
+     "ties": 0,
+     "winRate": 45.71
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 63,
+     "wins": 25,
+     "losses": 37,
+     "ties": 1,
+     "winRate": 39.68
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 58,
+     "wins": 20,
+     "losses": 38,
+     "ties": 0,
+     "winRate": 34.48
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 46,
+     "wins": 25,
+     "losses": 19,
+     "ties": 2,
+     "winRate": 54.35
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 42,
+     "wins": 21,
+     "losses": 21,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "pikachu-ex-pawmot": {
+     "games": 40,
+     "wins": 18,
+     "losses": 22,
+     "ties": 0,
+     "winRate": 45.0
+    },
+    "lopunny-raboot": {
+     "games": 34,
+     "wins": 12,
+     "losses": 21,
+     "ties": 1,
+     "winRate": 35.29
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 28,
+     "wins": 18,
+     "losses": 10,
+     "ties": 0,
+     "winRate": 64.29
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 27,
+     "wins": 8,
+     "losses": 19,
+     "ties": 0,
+     "winRate": 29.63
+    },
+    "miraidon-ex-magnezone": {
+     "games": 24,
+     "wins": 13,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 54.17
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 21,
+     "wins": 13,
+     "losses": 8,
+     "ties": 0,
+     "winRate": 61.9
+    }
+   }
   },
   {
    "rank": 6,
@@ -132,7 +1087,198 @@
     "psychic"
    ],
    "file": "decks/meta/mega-altaria-ex-greninja.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 403,
+     "wins": 203,
+     "losses": 188,
+     "ties": 12,
+     "winRate": 50.37
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 276,
+     "wins": 111,
+     "losses": 156,
+     "ties": 9,
+     "winRate": 40.22
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 230,
+     "wins": 125,
+     "losses": 96,
+     "ties": 9,
+     "winRate": 54.35
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 222,
+     "wins": 108,
+     "losses": 108,
+     "ties": 6,
+     "winRate": 48.65
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 196,
+     "wins": 70,
+     "losses": 117,
+     "ties": 9,
+     "winRate": 35.71
+    },
+    "magnezone-miraidon-ex": {
+     "games": 1,
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 176,
+     "wins": 105,
+     "losses": 69,
+     "ties": 2,
+     "winRate": 59.66
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 138,
+     "wins": 103,
+     "losses": 34,
+     "ties": 1,
+     "winRate": 74.64
+    },
+    "umbreon-hydreigon": {
+     "games": 123,
+     "wins": 77,
+     "losses": 41,
+     "ties": 5,
+     "winRate": 62.6
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 95,
+     "wins": 58,
+     "losses": 36,
+     "ties": 1,
+     "winRate": 61.05
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 93,
+     "wins": 35,
+     "losses": 55,
+     "ties": 3,
+     "winRate": 37.63
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 82,
+     "wins": 40,
+     "losses": 40,
+     "ties": 2,
+     "winRate": 48.78
+    },
+    "entei-ex-charizard": {
+     "games": 74,
+     "wins": 40,
+     "losses": 33,
+     "ties": 1,
+     "winRate": 54.05
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 1,
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 62,
+     "wins": 46,
+     "losses": 12,
+     "ties": 4,
+     "winRate": 74.19
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 62,
+     "wins": 40,
+     "losses": 19,
+     "ties": 3,
+     "winRate": 64.52
+    },
+    "giratina-ex-dragonair": {
+     "games": 61,
+     "wins": 36,
+     "losses": 24,
+     "ties": 1,
+     "winRate": 59.02
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 59,
+     "wins": 26,
+     "losses": 31,
+     "ties": 2,
+     "winRate": 44.07
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 1,
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 49,
+     "wins": 18,
+     "losses": 31,
+     "ties": 0,
+     "winRate": 36.73
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 47,
+     "wins": 18,
+     "losses": 29,
+     "ties": 0,
+     "winRate": 38.3
+    },
+    "lopunny-raboot": {
+     "games": 46,
+     "wins": 26,
+     "losses": 19,
+     "ties": 1,
+     "winRate": 56.52
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 31,
+     "wins": 17,
+     "losses": 13,
+     "ties": 1,
+     "winRate": 54.84
+    },
+    "pikachu-ex-pawmot": {
+     "games": 1,
+     "wins": 0,
+     "losses": 1,
+     "ties": 0,
+     "winRate": 0.0
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 24,
+     "wins": 12,
+     "losses": 11,
+     "ties": 1,
+     "winRate": 50.0
+    },
+    "miraidon-ex-magnezone": {
+     "games": 21,
+     "wins": 10,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 47.62
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 20,
+     "wins": 15,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 75.0
+    }
+   }
   },
   {
    "rank": 7,
@@ -146,14 +1292,205 @@
    },
    "winRate": 52.78,
    "archetypeUrl": "https://play.limitlesstcg.com/decks/vespiquen-ex-b4-shuckle-ex-a4?game=POCKET&format=standard&set=C1",
-   "decklistUrl": "https://play.limitlesstcg.com/tournament/6ae7fbcb0d00101b48bf45b5/player/hectordf/decklist",
+   "decklistUrl": "https://play.limitlesstcg.com/tournament/6ac4ecf7245696afb3517853/player/adi1906/decklist",
    "slug": "vespiquen-ex-shuckle-ex",
    "tier": 1,
    "energy": [
-    "fighting"
+    "grass"
    ],
    "file": "decks/meta/vespiquen-ex-shuckle-ex.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 365,
+     "wins": 166,
+     "losses": 198,
+     "ties": 1,
+     "winRate": 45.48
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 291,
+     "wins": 223,
+     "losses": 65,
+     "ties": 3,
+     "winRate": 76.63
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 242,
+     "wins": 165,
+     "losses": 72,
+     "ties": 5,
+     "winRate": 68.18
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 220,
+     "wins": 109,
+     "losses": 109,
+     "ties": 2,
+     "winRate": 49.55
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 213,
+     "wins": 71,
+     "losses": 142,
+     "ties": 0,
+     "winRate": 33.33
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 177,
+     "wins": 105,
+     "losses": 68,
+     "ties": 4,
+     "winRate": 59.32
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 176,
+     "wins": 69,
+     "losses": 105,
+     "ties": 2,
+     "winRate": 39.2
+    },
+    "magnezone-miraidon-ex": {
+     "games": 173,
+     "wins": 21,
+     "losses": 152,
+     "ties": 0,
+     "winRate": 12.14
+    },
+    "umbreon-hydreigon": {
+     "games": 93,
+     "wins": 65,
+     "losses": 27,
+     "ties": 1,
+     "winRate": 69.89
+    },
+    "giratina-ex-dragonair": {
+     "games": 84,
+     "wins": 27,
+     "losses": 57,
+     "ties": 0,
+     "winRate": 32.14
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 82,
+     "wins": 36,
+     "losses": 46,
+     "ties": 0,
+     "winRate": 43.9
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 81,
+     "wins": 42,
+     "losses": 37,
+     "ties": 2,
+     "winRate": 51.85
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 74,
+     "wins": 59,
+     "losses": 14,
+     "ties": 1,
+     "winRate": 79.73
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 64,
+     "wins": 49,
+     "losses": 15,
+     "ties": 0,
+     "winRate": 76.56
+    },
+    "entei-ex-charizard": {
+     "games": 62,
+     "wins": 25,
+     "losses": 36,
+     "ties": 1,
+     "winRate": 40.32
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 61,
+     "wins": 24,
+     "losses": 36,
+     "ties": 1,
+     "winRate": 39.34
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 1,
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 57,
+     "wins": 15,
+     "losses": 41,
+     "ties": 1,
+     "winRate": 26.32
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 51,
+     "wins": 15,
+     "losses": 36,
+     "ties": 0,
+     "winRate": 29.41
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 42,
+     "wins": 32,
+     "losses": 10,
+     "ties": 0,
+     "winRate": 76.19
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 37,
+     "wins": 25,
+     "losses": 12,
+     "ties": 0,
+     "winRate": 67.57
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 29,
+     "wins": 25,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 86.21
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 29,
+     "wins": 17,
+     "losses": 10,
+     "ties": 2,
+     "winRate": 58.62
+    },
+    "miraidon-ex-magnezone": {
+     "games": 28,
+     "wins": 13,
+     "losses": 15,
+     "ties": 0,
+     "winRate": 46.43
+    },
+    "pikachu-ex-pawmot": {
+     "games": 24,
+     "wins": 15,
+     "losses": 9,
+     "ties": 0,
+     "winRate": 62.5
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 24,
+     "wins": 14,
+     "losses": 8,
+     "ties": 2,
+     "winRate": 58.33
+    },
+    "lopunny-raboot": {
+     "games": 22,
+     "wins": 13,
+     "losses": 9,
+     "ties": 0,
+     "winRate": 59.09
+    }
+   }
   },
   {
    "rank": 8,
@@ -174,7 +1511,198 @@
     "fighting"
    ],
    "file": "decks/meta/mega-lucario-ex-lucario.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 319,
+     "wins": 134,
+     "losses": 181,
+     "ties": 4,
+     "winRate": 42.01
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 267,
+     "wins": 149,
+     "losses": 116,
+     "ties": 2,
+     "winRate": 55.81
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 224,
+     "wins": 110,
+     "losses": 110,
+     "ties": 4,
+     "winRate": 49.11
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 218,
+     "wins": 131,
+     "losses": 84,
+     "ties": 3,
+     "winRate": 60.09
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 213,
+     "wins": 142,
+     "losses": 71,
+     "ties": 0,
+     "winRate": 66.67
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 183,
+     "wins": 61,
+     "losses": 119,
+     "ties": 3,
+     "winRate": 33.33
+    },
+    "magnezone-miraidon-ex": {
+     "games": 155,
+     "wins": 91,
+     "losses": 62,
+     "ties": 2,
+     "winRate": 58.71
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 138,
+     "wins": 34,
+     "losses": 103,
+     "ties": 1,
+     "winRate": 24.64
+    },
+    "umbreon-hydreigon": {
+     "games": 94,
+     "wins": 48,
+     "losses": 46,
+     "ties": 0,
+     "winRate": 51.06
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 72,
+     "wins": 32,
+     "losses": 40,
+     "ties": 0,
+     "winRate": 44.44
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 69,
+     "wins": 28,
+     "losses": 37,
+     "ties": 4,
+     "winRate": 40.58
+    },
+    "giratina-ex-dragonair": {
+     "games": 68,
+     "wins": 48,
+     "losses": 20,
+     "ties": 0,
+     "winRate": 70.59
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 60,
+     "wins": 37,
+     "losses": 23,
+     "ties": 0,
+     "winRate": 61.67
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 57,
+     "wins": 23,
+     "losses": 34,
+     "ties": 0,
+     "winRate": 40.35
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 1,
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 52,
+     "wins": 34,
+     "losses": 17,
+     "ties": 1,
+     "winRate": 65.38
+    },
+    "entei-ex-charizard": {
+     "games": 51,
+     "wins": 23,
+     "losses": 25,
+     "ties": 3,
+     "winRate": 45.1
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 47,
+     "wins": 21,
+     "losses": 26,
+     "ties": 0,
+     "winRate": 44.68
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 44,
+     "wins": 22,
+     "losses": 21,
+     "ties": 1,
+     "winRate": 50.0
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 34,
+     "wins": 21,
+     "losses": 13,
+     "ties": 0,
+     "winRate": 61.76
+    },
+    "lopunny-raboot": {
+     "games": 1,
+     "wins": 0,
+     "losses": 1,
+     "ties": 0,
+     "winRate": 0.0
+    },
+    "pikachu-ex-pawmot": {
+     "games": 30,
+     "wins": 20,
+     "losses": 10,
+     "ties": 0,
+     "winRate": 66.67
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 30,
+     "wins": 11,
+     "losses": 19,
+     "ties": 0,
+     "winRate": 36.67
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 28,
+     "wins": 14,
+     "losses": 14,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 24,
+     "wins": 11,
+     "losses": 13,
+     "ties": 0,
+     "winRate": 45.83
+    },
+    "miraidon-ex-magnezone": {
+     "games": 21,
+     "wins": 12,
+     "losses": 9,
+     "ties": 0,
+     "winRate": 57.14
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 20,
+     "wins": 13,
+     "losses": 7,
+     "ties": 0,
+     "winRate": 65.0
+    }
+   }
   },
   {
    "rank": 9,
@@ -195,7 +1723,198 @@
     "darkness"
    ],
    "file": "decks/meta/umbreon-hydreigon.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 312,
+     "wins": 150,
+     "losses": 160,
+     "ties": 2,
+     "winRate": 48.08
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 188,
+     "wins": 61,
+     "losses": 123,
+     "ties": 4,
+     "winRate": 32.45
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 143,
+     "wins": 52,
+     "losses": 89,
+     "ties": 2,
+     "winRate": 36.36
+    },
+    "umbreon-hydreigon": {
+     "games": 142,
+     "wins": 70,
+     "losses": 70,
+     "ties": 2,
+     "winRate": 49.3
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 130,
+     "wins": 35,
+     "losses": 94,
+     "ties": 1,
+     "winRate": 26.92
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 123,
+     "wins": 41,
+     "losses": 77,
+     "ties": 5,
+     "winRate": 33.33
+    },
+    "magnezone-miraidon-ex": {
+     "games": 114,
+     "wins": 63,
+     "losses": 49,
+     "ties": 2,
+     "winRate": 55.26
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 108,
+     "wins": 43,
+     "losses": 65,
+     "ties": 0,
+     "winRate": 39.81
+    },
+    "giratina-ex-dragonair": {
+     "games": 98,
+     "wins": 51,
+     "losses": 44,
+     "ties": 3,
+     "winRate": 52.04
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 97,
+     "wins": 40,
+     "losses": 56,
+     "ties": 1,
+     "winRate": 41.24
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 94,
+     "wins": 46,
+     "losses": 48,
+     "ties": 0,
+     "winRate": 48.94
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 93,
+     "wins": 27,
+     "losses": 65,
+     "ties": 1,
+     "winRate": 29.03
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 1,
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 83,
+     "wins": 42,
+     "losses": 40,
+     "ties": 1,
+     "winRate": 50.6
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 66,
+     "wins": 40,
+     "losses": 25,
+     "ties": 1,
+     "winRate": 60.61
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 54,
+     "wins": 28,
+     "losses": 25,
+     "ties": 1,
+     "winRate": 51.85
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 51,
+     "wins": 22,
+     "losses": 28,
+     "ties": 1,
+     "winRate": 43.14
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 48,
+     "wins": 15,
+     "losses": 32,
+     "ties": 1,
+     "winRate": 31.25
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 38,
+     "wins": 14,
+     "losses": 22,
+     "ties": 2,
+     "winRate": 36.84
+    },
+    "pikachu-ex-pawmot": {
+     "games": 36,
+     "wins": 22,
+     "losses": 12,
+     "ties": 2,
+     "winRate": 61.11
+    },
+    "lopunny-raboot": {
+     "games": 32,
+     "wins": 20,
+     "losses": 12,
+     "ties": 0,
+     "winRate": 62.5
+    },
+    "miraidon-ex-magnezone": {
+     "games": 25,
+     "wins": 14,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 56.0
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 24,
+     "wins": 17,
+     "losses": 7,
+     "ties": 0,
+     "winRate": 70.83
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 23,
+     "wins": 16,
+     "losses": 7,
+     "ties": 0,
+     "winRate": 69.57
+    },
+    "entei-ex-charizard": {
+     "games": 22,
+     "wins": 10,
+     "losses": 12,
+     "ties": 0,
+     "winRate": 45.45
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 15,
+     "wins": 10,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 66.67
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 14,
+     "wins": 5,
+     "losses": 9,
+     "ties": 0,
+     "winRate": 35.71
+    }
+   }
   },
   {
    "rank": 10,
@@ -216,7 +1935,198 @@
     "water"
    ],
    "file": "decks/meta/mega-greninja-ex-greninja-ex.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 208,
+     "wins": 96,
+     "losses": 107,
+     "ties": 5,
+     "winRate": 46.15
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 129,
+     "wins": 58,
+     "losses": 68,
+     "ties": 3,
+     "winRate": 44.96
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 125,
+     "wins": 34,
+     "losses": 86,
+     "ties": 5,
+     "winRate": 27.2
+    },
+    "umbreon-hydreigon": {
+     "games": 108,
+     "wins": 65,
+     "losses": 43,
+     "ties": 0,
+     "winRate": 60.19
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 100,
+     "wins": 62,
+     "losses": 36,
+     "ties": 2,
+     "winRate": 62.0
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 93,
+     "wins": 55,
+     "losses": 35,
+     "ties": 3,
+     "winRate": 59.14
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 78,
+     "wins": 38,
+     "losses": 38,
+     "ties": 2,
+     "winRate": 48.72
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 74,
+     "wins": 14,
+     "losses": 59,
+     "ties": 1,
+     "winRate": 18.92
+    },
+    "magnezone-miraidon-ex": {
+     "games": 70,
+     "wins": 18,
+     "losses": 52,
+     "ties": 0,
+     "winRate": 25.71
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 65,
+     "wins": 19,
+     "losses": 44,
+     "ties": 2,
+     "winRate": 29.23
+    },
+    "giratina-ex-dragonair": {
+     "games": 63,
+     "wins": 19,
+     "losses": 44,
+     "ties": 0,
+     "winRate": 30.16
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 60,
+     "wins": 23,
+     "losses": 37,
+     "ties": 0,
+     "winRate": 38.33
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 50,
+     "wins": 19,
+     "losses": 29,
+     "ties": 2,
+     "winRate": 38.0
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 47,
+     "wins": 24,
+     "losses": 23,
+     "ties": 0,
+     "winRate": 51.06
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 45,
+     "wins": 26,
+     "losses": 19,
+     "ties": 0,
+     "winRate": 57.78
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 45,
+     "wins": 22,
+     "losses": 21,
+     "ties": 2,
+     "winRate": 48.89
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 45,
+     "wins": 20,
+     "losses": 23,
+     "ties": 2,
+     "winRate": 44.44
+    },
+    "pikachu-ex-pawmot": {
+     "games": 37,
+     "wins": 14,
+     "losses": 22,
+     "ties": 1,
+     "winRate": 37.84
+    },
+    "miraidon-ex-magnezone": {
+     "games": 34,
+     "wins": 7,
+     "losses": 26,
+     "ties": 1,
+     "winRate": 20.59
+    },
+    "entei-ex-charizard": {
+     "games": 24,
+     "wins": 11,
+     "losses": 13,
+     "ties": 0,
+     "winRate": 45.83
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 23,
+     "wins": 5,
+     "losses": 18,
+     "ties": 0,
+     "winRate": 21.74
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 22,
+     "wins": 8,
+     "losses": 14,
+     "ties": 0,
+     "winRate": 36.36
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 22,
+     "wins": 6,
+     "losses": 15,
+     "ties": 1,
+     "winRate": 27.27
+    },
+    "lopunny-raboot": {
+     "games": 22,
+     "wins": 5,
+     "losses": 16,
+     "ties": 1,
+     "winRate": 22.73
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 21,
+     "wins": 6,
+     "losses": 15,
+     "ties": 0,
+     "winRate": 28.57
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 19,
+     "wins": 6,
+     "losses": 13,
+     "ties": 0,
+     "winRate": 31.58
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 17,
+     "wins": 5,
+     "losses": 11,
+     "ties": 1,
+     "winRate": 29.41
+    }
+   }
   },
   {
    "rank": 11,
@@ -238,7 +2148,198 @@
     "psychic"
    ],
    "file": "decks/meta/giratina-ex-dragonair.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 190,
+     "wins": 84,
+     "losses": 98,
+     "ties": 8,
+     "winRate": 44.21
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 123,
+     "wins": 68,
+     "losses": 54,
+     "ties": 1,
+     "winRate": 55.28
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 109,
+     "wins": 27,
+     "losses": 80,
+     "ties": 2,
+     "winRate": 24.77
+    },
+    "umbreon-hydreigon": {
+     "games": 98,
+     "wins": 44,
+     "losses": 51,
+     "ties": 3,
+     "winRate": 44.9
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 84,
+     "wins": 57,
+     "losses": 27,
+     "ties": 0,
+     "winRate": 67.86
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 79,
+     "wins": 36,
+     "losses": 40,
+     "ties": 3,
+     "winRate": 45.57
+    },
+    "magnezone-miraidon-ex": {
+     "games": 70,
+     "wins": 38,
+     "losses": 32,
+     "ties": 0,
+     "winRate": 54.29
+    },
+    "giratina-ex-dragonair": {
+     "games": 70,
+     "wins": 35,
+     "losses": 35,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 68,
+     "wins": 20,
+     "losses": 48,
+     "ties": 0,
+     "winRate": 29.41
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 67,
+     "wins": 27,
+     "losses": 39,
+     "ties": 1,
+     "winRate": 40.3
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 63,
+     "wins": 44,
+     "losses": 19,
+     "ties": 0,
+     "winRate": 69.84
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 61,
+     "wins": 24,
+     "losses": 36,
+     "ties": 1,
+     "winRate": 39.34
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 44,
+     "wins": 29,
+     "losses": 14,
+     "ties": 1,
+     "winRate": 65.91
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 44,
+     "wins": 29,
+     "losses": 11,
+     "ties": 4,
+     "winRate": 65.91
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 44,
+     "wins": 19,
+     "losses": 25,
+     "ties": 0,
+     "winRate": 43.18
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 44,
+     "wins": 15,
+     "losses": 26,
+     "ties": 3,
+     "winRate": 34.09
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 41,
+     "wins": 16,
+     "losses": 25,
+     "ties": 0,
+     "winRate": 39.02
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 38,
+     "wins": 10,
+     "losses": 28,
+     "ties": 0,
+     "winRate": 26.32
+    },
+    "pikachu-ex-pawmot": {
+     "games": 30,
+     "wins": 16,
+     "losses": 14,
+     "ties": 0,
+     "winRate": 53.33
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 27,
+     "wins": 6,
+     "losses": 20,
+     "ties": 1,
+     "winRate": 22.22
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 26,
+     "wins": 11,
+     "losses": 14,
+     "ties": 1,
+     "winRate": 42.31
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 25,
+     "wins": 10,
+     "losses": 15,
+     "ties": 0,
+     "winRate": 40.0
+    },
+    "miraidon-ex-magnezone": {
+     "games": 21,
+     "wins": 13,
+     "losses": 7,
+     "ties": 1,
+     "winRate": 61.9
+    },
+    "entei-ex-charizard": {
+     "games": 19,
+     "wins": 5,
+     "losses": 14,
+     "ties": 0,
+     "winRate": 26.32
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 17,
+     "wins": 9,
+     "losses": 8,
+     "ties": 0,
+     "winRate": 52.94
+    },
+    "lopunny-raboot": {
+     "games": 15,
+     "wins": 9,
+     "losses": 5,
+     "ties": 1,
+     "winRate": 60.0
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 10,
+     "wins": 5,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 50.0
+    }
+   }
   },
   {
    "rank": 12,
@@ -259,7 +2360,198 @@
     "darkness"
    ],
    "file": "decks/meta/hydreigon-mega-absol-ex.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 208,
+     "wins": 118,
+     "losses": 85,
+     "ties": 5,
+     "winRate": 56.73
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 149,
+     "wins": 54,
+     "losses": 91,
+     "ties": 4,
+     "winRate": 36.24
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 130,
+     "wins": 53,
+     "losses": 74,
+     "ties": 3,
+     "winRate": 40.77
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 114,
+     "wins": 56,
+     "losses": 54,
+     "ties": 4,
+     "winRate": 49.12
+    },
+    "magnezone-miraidon-ex": {
+     "games": 105,
+     "wins": 69,
+     "losses": 33,
+     "ties": 3,
+     "winRate": 65.71
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 95,
+     "wins": 36,
+     "losses": 58,
+     "ties": 1,
+     "winRate": 37.89
+    },
+    "umbreon-hydreigon": {
+     "games": 83,
+     "wins": 40,
+     "losses": 42,
+     "ties": 1,
+     "winRate": 48.19
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 82,
+     "wins": 46,
+     "losses": 36,
+     "ties": 0,
+     "winRate": 56.1
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 72,
+     "wins": 40,
+     "losses": 32,
+     "ties": 0,
+     "winRate": 55.56
+    },
+    "entei-ex-charizard": {
+     "games": 64,
+     "wins": 36,
+     "losses": 28,
+     "ties": 0,
+     "winRate": 56.25
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 47,
+     "wins": 23,
+     "losses": 24,
+     "ties": 0,
+     "winRate": 48.94
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 42,
+     "wins": 21,
+     "losses": 21,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "giratina-ex-dragonair": {
+     "games": 38,
+     "wins": 28,
+     "losses": 10,
+     "ties": 0,
+     "winRate": 73.68
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 38,
+     "wins": 24,
+     "losses": 14,
+     "ties": 0,
+     "winRate": 63.16
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 38,
+     "wins": 16,
+     "losses": 21,
+     "ties": 1,
+     "winRate": 42.11
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 35,
+     "wins": 24,
+     "losses": 10,
+     "ties": 1,
+     "winRate": 68.57
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 33,
+     "wins": 12,
+     "losses": 21,
+     "ties": 0,
+     "winRate": 36.36
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 31,
+     "wins": 19,
+     "losses": 12,
+     "ties": 0,
+     "winRate": 61.29
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 30,
+     "wins": 11,
+     "losses": 19,
+     "ties": 0,
+     "winRate": 36.67
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 29,
+     "wins": 18,
+     "losses": 10,
+     "ties": 1,
+     "winRate": 62.07
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 26,
+     "wins": 14,
+     "losses": 11,
+     "ties": 1,
+     "winRate": 53.85
+    },
+    "pikachu-ex-pawmot": {
+     "games": 20,
+     "wins": 15,
+     "losses": 4,
+     "ties": 1,
+     "winRate": 75.0
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 16,
+     "wins": 4,
+     "losses": 11,
+     "ties": 1,
+     "winRate": 25.0
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 15,
+     "wins": 10,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 66.67
+    },
+    "miraidon-ex-magnezone": {
+     "games": 12,
+     "wins": 11,
+     "losses": 1,
+     "ties": 0,
+     "winRate": 91.67
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 8,
+     "wins": 4,
+     "losses": 3,
+     "ties": 1,
+     "winRate": 50.0
+    },
+    "lopunny-raboot": {
+     "games": 8,
+     "wins": 4,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 50.0
+    }
+   }
   },
   {
    "rank": 13,
@@ -280,7 +2572,198 @@
     "lightning"
    ],
    "file": "decks/meta/mega-manectric-ex-heliolisk.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 178,
+     "wins": 78,
+     "losses": 95,
+     "ties": 5,
+     "winRate": 43.82
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 129,
+     "wins": 70,
+     "losses": 58,
+     "ties": 1,
+     "winRate": 54.26
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 108,
+     "wins": 29,
+     "losses": 75,
+     "ties": 4,
+     "winRate": 26.85
+    },
+    "umbreon-hydreigon": {
+     "games": 88,
+     "wins": 34,
+     "losses": 53,
+     "ties": 1,
+     "winRate": 38.64
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 81,
+     "wins": 37,
+     "losses": 42,
+     "ties": 2,
+     "winRate": 45.68
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 76,
+     "wins": 38,
+     "losses": 32,
+     "ties": 6,
+     "winRate": 50.0
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 67,
+     "wins": 46,
+     "losses": 21,
+     "ties": 0,
+     "winRate": 68.66
+    },
+    "giratina-ex-dragonair": {
+     "games": 67,
+     "wins": 39,
+     "losses": 27,
+     "ties": 1,
+     "winRate": 58.21
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 65,
+     "wins": 44,
+     "losses": 19,
+     "ties": 2,
+     "winRate": 67.69
+    },
+    "magnezone-miraidon-ex": {
+     "games": 58,
+     "wins": 38,
+     "losses": 20,
+     "ties": 0,
+     "winRate": 65.52
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 54,
+     "wins": 38,
+     "losses": 16,
+     "ties": 0,
+     "winRate": 70.37
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 53,
+     "wins": 22,
+     "losses": 30,
+     "ties": 1,
+     "winRate": 41.51
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 42,
+     "wins": 21,
+     "losses": 21,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 38,
+     "wins": 14,
+     "losses": 24,
+     "ties": 0,
+     "winRate": 36.84
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 36,
+     "wins": 28,
+     "losses": 7,
+     "ties": 1,
+     "winRate": 77.78
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 36,
+     "wins": 8,
+     "losses": 27,
+     "ties": 1,
+     "winRate": 22.22
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 25,
+     "wins": 19,
+     "losses": 6,
+     "ties": 0,
+     "winRate": 76.0
+    },
+    "miraidon-ex-magnezone": {
+     "games": 25,
+     "wins": 11,
+     "losses": 14,
+     "ties": 0,
+     "winRate": 44.0
+    },
+    "lopunny-raboot": {
+     "games": 22,
+     "wins": 17,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 77.27
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 22,
+     "wins": 4,
+     "losses": 18,
+     "ties": 0,
+     "winRate": 18.18
+    },
+    "pikachu-ex-pawmot": {
+     "games": 19,
+     "wins": 15,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 78.95
+    },
+    "entei-ex-charizard": {
+     "games": 18,
+     "wins": 10,
+     "losses": 8,
+     "ties": 0,
+     "winRate": 55.56
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 18,
+     "wins": 5,
+     "losses": 12,
+     "ties": 1,
+     "winRate": 27.78
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 16,
+     "wins": 6,
+     "losses": 10,
+     "ties": 0,
+     "winRate": 37.5
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 16,
+     "wins": 5,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 31.25
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 13,
+     "wins": 4,
+     "losses": 9,
+     "ties": 0,
+     "winRate": 30.77
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 12,
+     "wins": 2,
+     "losses": 10,
+     "ties": 0,
+     "winRate": 16.67
+    }
+   }
   },
   {
    "rank": 14,
@@ -301,7 +2784,198 @@
     "water"
    ],
    "file": "decks/meta/greninja-ex-mega-greninja-ex.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 210,
+     "wins": 114,
+     "losses": 88,
+     "ties": 8,
+     "winRate": 54.29
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 117,
+     "wins": 44,
+     "losses": 68,
+     "ties": 5,
+     "winRate": 37.61
+    },
+    "umbreon-hydreigon": {
+     "games": 97,
+     "wins": 56,
+     "losses": 40,
+     "ties": 1,
+     "winRate": 57.73
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 82,
+     "wins": 40,
+     "losses": 40,
+     "ties": 2,
+     "winRate": 48.78
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 81,
+     "wins": 32,
+     "losses": 47,
+     "ties": 2,
+     "winRate": 39.51
+    },
+    "magnezone-miraidon-ex": {
+     "games": 73,
+     "wins": 23,
+     "losses": 48,
+     "ties": 2,
+     "winRate": 31.51
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 71,
+     "wins": 43,
+     "losses": 23,
+     "ties": 5,
+     "winRate": 60.56
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 64,
+     "wins": 15,
+     "losses": 49,
+     "ties": 0,
+     "winRate": 23.44
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 62,
+     "wins": 29,
+     "losses": 29,
+     "ties": 4,
+     "winRate": 46.77
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 54,
+     "wins": 16,
+     "losses": 38,
+     "ties": 0,
+     "winRate": 29.63
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 50,
+     "wins": 29,
+     "losses": 19,
+     "ties": 2,
+     "winRate": 58.0
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 44,
+     "wins": 25,
+     "losses": 18,
+     "ties": 1,
+     "winRate": 56.82
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 44,
+     "wins": 21,
+     "losses": 22,
+     "ties": 1,
+     "winRate": 47.73
+    },
+    "giratina-ex-dragonair": {
+     "games": 1,
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 38,
+     "wins": 21,
+     "losses": 16,
+     "ties": 1,
+     "winRate": 55.26
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 35,
+     "wins": 16,
+     "losses": 18,
+     "ties": 1,
+     "winRate": 45.71
+    },
+    "entei-ex-charizard": {
+     "games": 27,
+     "wins": 13,
+     "losses": 14,
+     "ties": 0,
+     "winRate": 48.15
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 26,
+     "wins": 16,
+     "losses": 10,
+     "ties": 0,
+     "winRate": 61.54
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 26,
+     "wins": 15,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 57.69
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 21,
+     "wins": 13,
+     "losses": 8,
+     "ties": 0,
+     "winRate": 61.9
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 21,
+     "wins": 11,
+     "losses": 9,
+     "ties": 1,
+     "winRate": 52.38
+    },
+    "lopunny-raboot": {
+     "games": 1,
+     "wins": 0,
+     "losses": 1,
+     "ties": 0,
+     "winRate": 0.0
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 19,
+     "wins": 11,
+     "losses": 8,
+     "ties": 0,
+     "winRate": 57.89
+    },
+    "miraidon-ex-magnezone": {
+     "games": 17,
+     "wins": 6,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 35.29
+    },
+    "pikachu-ex-pawmot": {
+     "games": 15,
+     "wins": 6,
+     "losses": 9,
+     "ties": 0,
+     "winRate": 40.0
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 15,
+     "wins": 6,
+     "losses": 9,
+     "ties": 0,
+     "winRate": 40.0
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 14,
+     "wins": 2,
+     "losses": 12,
+     "ties": 0,
+     "winRate": 14.29
+    }
+   }
   },
   {
    "rank": 15,
@@ -323,7 +2997,198 @@
     "water"
    ],
    "file": "decks/meta/mega-sceptile-ex-greninja.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 161,
+     "wins": 61,
+     "losses": 97,
+     "ties": 3,
+     "winRate": 37.89
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 110,
+     "wins": 42,
+     "losses": 66,
+     "ties": 2,
+     "winRate": 38.18
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 82,
+     "wins": 48,
+     "losses": 33,
+     "ties": 1,
+     "winRate": 58.54
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 77,
+     "wins": 27,
+     "losses": 47,
+     "ties": 3,
+     "winRate": 35.06
+    },
+    "magnezone-miraidon-ex": {
+     "games": 72,
+     "wins": 32,
+     "losses": 36,
+     "ties": 4,
+     "winRate": 44.44
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 69,
+     "wins": 37,
+     "losses": 28,
+     "ties": 4,
+     "winRate": 53.62
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 61,
+     "wins": 36,
+     "losses": 24,
+     "ties": 1,
+     "winRate": 59.02
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 59,
+     "wins": 31,
+     "losses": 26,
+     "ties": 2,
+     "winRate": 52.54
+    },
+    "umbreon-hydreigon": {
+     "games": 48,
+     "wins": 32,
+     "losses": 15,
+     "ties": 1,
+     "winRate": 66.67
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 45,
+     "wins": 19,
+     "losses": 26,
+     "ties": 0,
+     "winRate": 42.22
+    },
+    "giratina-ex-dragonair": {
+     "games": 41,
+     "wins": 25,
+     "losses": 16,
+     "ties": 0,
+     "winRate": 60.98
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 38,
+     "wins": 18,
+     "losses": 18,
+     "ties": 2,
+     "winRate": 47.37
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 37,
+     "wins": 14,
+     "losses": 21,
+     "ties": 2,
+     "winRate": 37.84
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 36,
+     "wins": 7,
+     "losses": 28,
+     "ties": 1,
+     "winRate": 19.44
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 35,
+     "wins": 18,
+     "losses": 16,
+     "ties": 1,
+     "winRate": 51.43
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 30,
+     "wins": 19,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 63.33
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 22,
+     "wins": 13,
+     "losses": 8,
+     "ties": 1,
+     "winRate": 59.09
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 21,
+     "wins": 11,
+     "losses": 10,
+     "ties": 0,
+     "winRate": 52.38
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 19,
+     "wins": 6,
+     "losses": 11,
+     "ties": 2,
+     "winRate": 31.58
+    },
+    "pikachu-ex-pawmot": {
+     "games": 18,
+     "wins": 15,
+     "losses": 3,
+     "ties": 0,
+     "winRate": 83.33
+    },
+    "entei-ex-charizard": {
+     "games": 17,
+     "wins": 6,
+     "losses": 10,
+     "ties": 1,
+     "winRate": 35.29
+    },
+    "miraidon-ex-magnezone": {
+     "games": 16,
+     "wins": 8,
+     "losses": 8,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 14,
+     "wins": 10,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 71.43
+    },
+    "lopunny-raboot": {
+     "games": 1,
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 11,
+     "wins": 3,
+     "losses": 8,
+     "ties": 0,
+     "winRate": 27.27
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 9,
+     "wins": 5,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 55.56
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 7,
+     "wins": 3,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 42.86
+    }
+   }
   },
   {
    "rank": 16,
@@ -344,7 +3209,198 @@
     "fire"
    ],
    "file": "decks/meta/entei-ex-charizard.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 146,
+     "wins": 75,
+     "losses": 68,
+     "ties": 3,
+     "winRate": 51.37
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 118,
+     "wins": 52,
+     "losses": 64,
+     "ties": 2,
+     "winRate": 44.07
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 102,
+     "wins": 41,
+     "losses": 56,
+     "ties": 5,
+     "winRate": 40.2
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 98,
+     "wins": 46,
+     "losses": 51,
+     "ties": 1,
+     "winRate": 46.94
+    },
+    "entei-ex-charizard": {
+     "games": 86,
+     "wins": 41,
+     "losses": 41,
+     "ties": 4,
+     "winRate": 47.67
+    },
+    "magnezone-miraidon-ex": {
+     "games": 76,
+     "wins": 47,
+     "losses": 26,
+     "ties": 3,
+     "winRate": 61.84
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 74,
+     "wins": 33,
+     "losses": 40,
+     "ties": 1,
+     "winRate": 44.59
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 64,
+     "wins": 28,
+     "losses": 36,
+     "ties": 0,
+     "winRate": 43.75
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 62,
+     "wins": 36,
+     "losses": 25,
+     "ties": 1,
+     "winRate": 58.06
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 51,
+     "wins": 25,
+     "losses": 23,
+     "ties": 3,
+     "winRate": 49.02
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 46,
+     "wins": 19,
+     "losses": 25,
+     "ties": 2,
+     "winRate": 41.3
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 41,
+     "wins": 23,
+     "losses": 18,
+     "ties": 0,
+     "winRate": 56.1
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 35,
+     "wins": 18,
+     "losses": 15,
+     "ties": 2,
+     "winRate": 51.43
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 27,
+     "wins": 14,
+     "losses": 13,
+     "ties": 0,
+     "winRate": 51.85
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 24,
+     "wins": 13,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 54.17
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 23,
+     "wins": 13,
+     "losses": 8,
+     "ties": 2,
+     "winRate": 56.52
+    },
+    "umbreon-hydreigon": {
+     "games": 22,
+     "wins": 12,
+     "losses": 10,
+     "ties": 0,
+     "winRate": 54.55
+    },
+    "giratina-ex-dragonair": {
+     "games": 19,
+     "wins": 14,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 73.68
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 18,
+     "wins": 8,
+     "losses": 10,
+     "ties": 0,
+     "winRate": 44.44
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 17,
+     "wins": 10,
+     "losses": 6,
+     "ties": 1,
+     "winRate": 58.82
+    },
+    "lopunny-raboot": {
+     "games": 10,
+     "wins": 7,
+     "losses": 3,
+     "ties": 0,
+     "winRate": 70.0
+    },
+    "pikachu-ex-pawmot": {
+     "games": 1,
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    },
+    "miraidon-ex-magnezone": {
+     "games": 9,
+     "wins": 3,
+     "losses": 6,
+     "ties": 0,
+     "winRate": 33.33
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 7,
+     "wins": 4,
+     "losses": 3,
+     "ties": 0,
+     "winRate": 57.14
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 3,
+     "wins": 2,
+     "losses": 1,
+     "ties": 0,
+     "winRate": 66.67
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 2,
+     "wins": 2,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 1,
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    }
+   }
   },
   {
    "rank": 17,
@@ -365,7 +3421,198 @@
     "psychic"
    ],
    "file": "decks/meta/mega-mewtwo-x-ex-mew-ex.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 150,
+     "wins": 71,
+     "losses": 74,
+     "ties": 5,
+     "winRate": 47.33
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 81,
+     "wins": 23,
+     "losses": 58,
+     "ties": 0,
+     "winRate": 28.4
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 74,
+     "wins": 43,
+     "losses": 28,
+     "ties": 3,
+     "winRate": 58.11
+    },
+    "umbreon-hydreigon": {
+     "games": 66,
+     "wins": 25,
+     "losses": 40,
+     "ties": 1,
+     "winRate": 37.88
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 58,
+     "wins": 41,
+     "losses": 15,
+     "ties": 2,
+     "winRate": 70.69
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 57,
+     "wins": 34,
+     "losses": 23,
+     "ties": 0,
+     "winRate": 59.65
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 54,
+     "wins": 18,
+     "losses": 34,
+     "ties": 2,
+     "winRate": 33.33
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 49,
+     "wins": 15,
+     "losses": 32,
+     "ties": 2,
+     "winRate": 30.61
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 48,
+     "wins": 23,
+     "losses": 23,
+     "ties": 2,
+     "winRate": 47.92
+    },
+    "magnezone-miraidon-ex": {
+     "games": 46,
+     "wins": 19,
+     "losses": 25,
+     "ties": 2,
+     "winRate": 41.3
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 45,
+     "wins": 21,
+     "losses": 22,
+     "ties": 2,
+     "winRate": 46.67
+    },
+    "giratina-ex-dragonair": {
+     "games": 44,
+     "wins": 26,
+     "losses": 15,
+     "ties": 3,
+     "winRate": 59.09
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 44,
+     "wins": 18,
+     "losses": 25,
+     "ties": 1,
+     "winRate": 40.91
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 37,
+     "wins": 21,
+     "losses": 14,
+     "ties": 2,
+     "winRate": 56.76
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 36,
+     "wins": 27,
+     "losses": 8,
+     "ties": 1,
+     "winRate": 75.0
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 29,
+     "wins": 10,
+     "losses": 18,
+     "ties": 1,
+     "winRate": 34.48
+    },
+    "miraidon-ex-magnezone": {
+     "games": 23,
+     "wins": 14,
+     "losses": 7,
+     "ties": 2,
+     "winRate": 60.87
+    },
+    "pikachu-ex-pawmot": {
+     "games": 2,
+     "wins": 0,
+     "losses": 2,
+     "ties": 0,
+     "winRate": 0.0
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 21,
+     "wins": 8,
+     "losses": 13,
+     "ties": 0,
+     "winRate": 38.1
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 20,
+     "wins": 9,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 45.0
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 19,
+     "wins": 7,
+     "losses": 10,
+     "ties": 2,
+     "winRate": 36.84
+    },
+    "lopunny-raboot": {
+     "games": 17,
+     "wins": 8,
+     "losses": 8,
+     "ties": 1,
+     "winRate": 47.06
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 14,
+     "wins": 6,
+     "losses": 8,
+     "ties": 0,
+     "winRate": 42.86
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 8,
+     "wins": 4,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "entei-ex-charizard": {
+     "games": 7,
+     "wins": 3,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 42.86
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 7,
+     "wins": 2,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 28.57
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 5,
+     "wins": 3,
+     "losses": 2,
+     "ties": 0,
+     "winRate": 60.0
+    }
+   }
   },
   {
    "rank": 18,
@@ -386,7 +3633,198 @@
     "lightning"
    ],
    "file": "decks/meta/dedenne-ex-indeedee-ex.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 141,
+     "wins": 74,
+     "losses": 66,
+     "ties": 1,
+     "winRate": 52.48
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 101,
+     "wins": 71,
+     "losses": 29,
+     "ties": 1,
+     "winRate": 70.3
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 91,
+     "wins": 41,
+     "losses": 48,
+     "ties": 2,
+     "winRate": 45.05
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 83,
+     "wins": 53,
+     "losses": 29,
+     "ties": 1,
+     "winRate": 63.86
+    },
+    "magnezone-miraidon-ex": {
+     "games": 76,
+     "wins": 15,
+     "losses": 60,
+     "ties": 1,
+     "winRate": 19.74
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 57,
+     "wins": 41,
+     "losses": 15,
+     "ties": 1,
+     "winRate": 71.93
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 52,
+     "wins": 17,
+     "losses": 34,
+     "ties": 1,
+     "winRate": 32.69
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 47,
+     "wins": 29,
+     "losses": 18,
+     "ties": 0,
+     "winRate": 61.7
+    },
+    "entei-ex-charizard": {
+     "games": 41,
+     "wins": 18,
+     "losses": 23,
+     "ties": 0,
+     "winRate": 43.9
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 35,
+     "wins": 24,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 68.57
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 35,
+     "wins": 10,
+     "losses": 24,
+     "ties": 1,
+     "winRate": 28.57
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 26,
+     "wins": 11,
+     "losses": 11,
+     "ties": 4,
+     "winRate": 42.31
+    },
+    "umbreon-hydreigon": {
+     "games": 23,
+     "wins": 7,
+     "losses": 16,
+     "ties": 0,
+     "winRate": 30.43
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 21,
+     "wins": 15,
+     "losses": 6,
+     "ties": 0,
+     "winRate": 71.43
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 21,
+     "wins": 9,
+     "losses": 11,
+     "ties": 1,
+     "winRate": 42.86
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 20,
+     "wins": 11,
+     "losses": 7,
+     "ties": 2,
+     "winRate": 55.0
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 19,
+     "wins": 11,
+     "losses": 6,
+     "ties": 2,
+     "winRate": 57.89
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 18,
+     "wins": 12,
+     "losses": 5,
+     "ties": 1,
+     "winRate": 66.67
+    },
+    "giratina-ex-dragonair": {
+     "games": 17,
+     "wins": 8,
+     "losses": 9,
+     "ties": 0,
+     "winRate": 47.06
+    },
+    "pikachu-ex-pawmot": {
+     "games": 14,
+     "wins": 11,
+     "losses": 3,
+     "ties": 0,
+     "winRate": 78.57
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 13,
+     "wins": 2,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 15.38
+    },
+    "miraidon-ex-magnezone": {
+     "games": 12,
+     "wins": 4,
+     "losses": 8,
+     "ties": 0,
+     "winRate": 33.33
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 11,
+     "wins": 8,
+     "losses": 2,
+     "ties": 1,
+     "winRate": 72.73
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 9,
+     "wins": 8,
+     "losses": 1,
+     "ties": 0,
+     "winRate": 88.89
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 6,
+     "wins": 3,
+     "losses": 3,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 5,
+     "wins": 2,
+     "losses": 3,
+     "ties": 0,
+     "winRate": 40.0
+    },
+    "lopunny-raboot": {
+     "games": 4,
+     "wins": 1,
+     "losses": 3,
+     "ties": 0,
+     "winRate": 25.0
+    }
+   }
   },
   {
    "rank": 19,
@@ -407,7 +3845,198 @@
     "psychic"
    ],
    "file": "decks/meta/mega-mewtwo-x-ex-mega-diancie-ex.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 137,
+     "wins": 50,
+     "losses": 85,
+     "ties": 2,
+     "winRate": 36.5
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 73,
+     "wins": 44,
+     "losses": 28,
+     "ties": 1,
+     "winRate": 60.27
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 71,
+     "wins": 40,
+     "losses": 30,
+     "ties": 1,
+     "winRate": 56.34
+    },
+    "magnezone-miraidon-ex": {
+     "games": 63,
+     "wins": 37,
+     "losses": 25,
+     "ties": 1,
+     "winRate": 58.73
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 62,
+     "wins": 19,
+     "losses": 40,
+     "ties": 3,
+     "winRate": 30.65
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 60,
+     "wins": 22,
+     "losses": 34,
+     "ties": 4,
+     "winRate": 36.67
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 51,
+     "wins": 36,
+     "losses": 15,
+     "ties": 0,
+     "winRate": 70.59
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 47,
+     "wins": 26,
+     "losses": 21,
+     "ties": 0,
+     "winRate": 55.32
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 44,
+     "wins": 22,
+     "losses": 22,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "entei-ex-charizard": {
+     "games": 35,
+     "wins": 15,
+     "losses": 18,
+     "ties": 2,
+     "winRate": 42.86
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 26,
+     "wins": 11,
+     "losses": 14,
+     "ties": 1,
+     "winRate": 42.31
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 25,
+     "wins": 18,
+     "losses": 6,
+     "ties": 1,
+     "winRate": 72.0
+    },
+    "giratina-ex-dragonair": {
+     "games": 25,
+     "wins": 15,
+     "losses": 10,
+     "ties": 0,
+     "winRate": 60.0
+    },
+    "umbreon-hydreigon": {
+     "games": 24,
+     "wins": 7,
+     "losses": 17,
+     "ties": 0,
+     "winRate": 29.17
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 19,
+     "wins": 8,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 42.11
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 17,
+     "wins": 11,
+     "losses": 5,
+     "ties": 1,
+     "winRate": 64.71
+    },
+    "lopunny-raboot": {
+     "games": 15,
+     "wins": 4,
+     "losses": 10,
+     "ties": 1,
+     "winRate": 26.67
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 13,
+     "wins": 11,
+     "losses": 2,
+     "ties": 0,
+     "winRate": 84.62
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 13,
+     "wins": 9,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 69.23
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 13,
+     "wins": 4,
+     "losses": 9,
+     "ties": 0,
+     "winRate": 30.77
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 11,
+     "wins": 8,
+     "losses": 3,
+     "ties": 0,
+     "winRate": 72.73
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 11,
+     "wins": 7,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 63.64
+    },
+    "pikachu-ex-pawmot": {
+     "games": 9,
+     "wins": 5,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 55.56
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 8,
+     "wins": 1,
+     "losses": 7,
+     "ties": 0,
+     "winRate": 12.5
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 7,
+     "wins": 5,
+     "losses": 2,
+     "ties": 0,
+     "winRate": 71.43
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 7,
+     "wins": 5,
+     "losses": 2,
+     "ties": 0,
+     "winRate": 71.43
+    },
+    "miraidon-ex-magnezone": {
+     "games": 2,
+     "wins": 2,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    }
+   }
   },
   {
    "rank": 20,
@@ -428,7 +4057,198 @@
     "darkness"
    ],
    "file": "decks/meta/hoopa-ex-mega-sableye-ex.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 101,
+     "wins": 63,
+     "losses": 36,
+     "ties": 2,
+     "winRate": 62.38
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 78,
+     "wins": 41,
+     "losses": 33,
+     "ties": 4,
+     "winRate": 52.56
+    },
+    "magnezone-miraidon-ex": {
+     "games": 70,
+     "wins": 26,
+     "losses": 44,
+     "ties": 0,
+     "winRate": 37.14
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 62,
+     "wins": 39,
+     "losses": 23,
+     "ties": 0,
+     "winRate": 62.9
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 52,
+     "wins": 24,
+     "losses": 28,
+     "ties": 0,
+     "winRate": 46.15
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 49,
+     "wins": 31,
+     "losses": 18,
+     "ties": 0,
+     "winRate": 63.27
+    },
+    "entei-ex-charizard": {
+     "games": 46,
+     "wins": 25,
+     "losses": 19,
+     "ties": 2,
+     "winRate": 54.35
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 42,
+     "wins": 10,
+     "losses": 32,
+     "ties": 0,
+     "winRate": 23.81
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 35,
+     "wins": 11,
+     "losses": 24,
+     "ties": 0,
+     "winRate": 31.43
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 34,
+     "wins": 13,
+     "losses": 21,
+     "ties": 0,
+     "winRate": 38.24
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 33,
+     "wins": 21,
+     "losses": 12,
+     "ties": 0,
+     "winRate": 63.64
+    },
+    "giratina-ex-dragonair": {
+     "games": 26,
+     "wins": 14,
+     "losses": 11,
+     "ties": 1,
+     "winRate": 53.85
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 25,
+     "wins": 6,
+     "losses": 18,
+     "ties": 1,
+     "winRate": 24.0
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 24,
+     "wins": 11,
+     "losses": 11,
+     "ties": 2,
+     "winRate": 45.83
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 23,
+     "wins": 18,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 78.26
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 22,
+     "wins": 18,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 81.82
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 21,
+     "wins": 10,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 47.62
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 17,
+     "wins": 10,
+     "losses": 7,
+     "ties": 0,
+     "winRate": 58.82
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 17,
+     "wins": 9,
+     "losses": 6,
+     "ties": 2,
+     "winRate": 52.94
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 14,
+     "wins": 12,
+     "losses": 2,
+     "ties": 0,
+     "winRate": 85.71
+    },
+    "umbreon-hydreigon": {
+     "games": 14,
+     "wins": 9,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 64.29
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 14,
+     "wins": 8,
+     "losses": 6,
+     "ties": 0,
+     "winRate": 57.14
+    },
+    "lopunny-raboot": {
+     "games": 9,
+     "wins": 6,
+     "losses": 3,
+     "ties": 0,
+     "winRate": 66.67
+    },
+    "pikachu-ex-pawmot": {
+     "games": 5,
+     "wins": 5,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 5,
+     "wins": 3,
+     "losses": 2,
+     "ties": 0,
+     "winRate": 60.0
+    },
+    "miraidon-ex-magnezone": {
+     "games": 5,
+     "wins": 2,
+     "losses": 3,
+     "ties": 0,
+     "winRate": 40.0
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 3,
+     "wins": 1,
+     "losses": 2,
+     "ties": 0,
+     "winRate": 33.33
+    }
+   }
   },
   {
    "rank": 21,
@@ -449,7 +4269,198 @@
     "lightning"
    ],
    "file": "decks/meta/pikachu-ex-pawmot.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 80,
+     "wins": 33,
+     "losses": 45,
+     "ties": 2,
+     "winRate": 41.25
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 52,
+     "wins": 15,
+     "losses": 37,
+     "ties": 0,
+     "winRate": 28.85
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 41,
+     "wins": 19,
+     "losses": 20,
+     "ties": 2,
+     "winRate": 46.34
+    },
+    "magnezone-miraidon-ex": {
+     "games": 40,
+     "wins": 22,
+     "losses": 18,
+     "ties": 0,
+     "winRate": 55.0
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 37,
+     "wins": 22,
+     "losses": 14,
+     "ties": 1,
+     "winRate": 59.46
+    },
+    "umbreon-hydreigon": {
+     "games": 36,
+     "wins": 12,
+     "losses": 22,
+     "ties": 2,
+     "winRate": 33.33
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 33,
+     "wins": 12,
+     "losses": 21,
+     "ties": 0,
+     "winRate": 36.36
+    },
+    "giratina-ex-dragonair": {
+     "games": 30,
+     "wins": 14,
+     "losses": 16,
+     "ties": 0,
+     "winRate": 46.67
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 30,
+     "wins": 10,
+     "losses": 20,
+     "ties": 0,
+     "winRate": 33.33
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 29,
+     "wins": 12,
+     "losses": 16,
+     "ties": 1,
+     "winRate": 41.38
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 24,
+     "wins": 9,
+     "losses": 15,
+     "ties": 0,
+     "winRate": 37.5
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 24,
+     "wins": 7,
+     "losses": 17,
+     "ties": 0,
+     "winRate": 29.17
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 21,
+     "wins": 10,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 47.62
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 20,
+     "wins": 4,
+     "losses": 15,
+     "ties": 1,
+     "winRate": 20.0
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 19,
+     "wins": 4,
+     "losses": 15,
+     "ties": 0,
+     "winRate": 21.05
+    },
+    "pikachu-ex-pawmot": {
+     "games": 18,
+     "wins": 9,
+     "losses": 9,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 18,
+     "wins": 3,
+     "losses": 15,
+     "ties": 0,
+     "winRate": 16.67
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 15,
+     "wins": 9,
+     "losses": 6,
+     "ties": 0,
+     "winRate": 60.0
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 14,
+     "wins": 5,
+     "losses": 9,
+     "ties": 0,
+     "winRate": 35.71
+    },
+    "lopunny-raboot": {
+     "games": 1,
+     "wins": 0,
+     "losses": 1,
+     "ties": 0,
+     "winRate": 0.0
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 14,
+     "wins": 3,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 21.43
+    },
+    "miraidon-ex-magnezone": {
+     "games": 13,
+     "wins": 6,
+     "losses": 6,
+     "ties": 1,
+     "winRate": 46.15
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 10,
+     "wins": 7,
+     "losses": 3,
+     "ties": 0,
+     "winRate": 70.0
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 9,
+     "wins": 4,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 44.44
+    },
+    "entei-ex-charizard": {
+     "games": 9,
+     "wins": 4,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 44.44
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 7,
+     "wins": 1,
+     "losses": 6,
+     "ties": 0,
+     "winRate": 14.29
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 5,
+     "wins": 0,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 0.0
+    }
+   }
   },
   {
    "rank": 22,
@@ -470,7 +4481,198 @@
     "water"
    ],
    "file": "decks/meta/chien-pao-ex-baxcalibur.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 95,
+     "wins": 58,
+     "losses": 37,
+     "ties": 0,
+     "winRate": 61.05
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 66,
+     "wins": 26,
+     "losses": 39,
+     "ties": 1,
+     "winRate": 39.39
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 62,
+     "wins": 12,
+     "losses": 46,
+     "ties": 4,
+     "winRate": 19.35
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 60,
+     "wins": 17,
+     "losses": 41,
+     "ties": 2,
+     "winRate": 28.33
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 45,
+     "wins": 27,
+     "losses": 18,
+     "ties": 0,
+     "winRate": 60.0
+    },
+    "magnezone-miraidon-ex": {
+     "games": 42,
+     "wins": 21,
+     "losses": 21,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 37,
+     "wins": 12,
+     "losses": 25,
+     "ties": 0,
+     "winRate": 32.43
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 31,
+     "wins": 12,
+     "losses": 19,
+     "ties": 0,
+     "winRate": 38.71
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 30,
+     "wins": 19,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 63.33
+    },
+    "entei-ex-charizard": {
+     "games": 23,
+     "wins": 8,
+     "losses": 13,
+     "ties": 2,
+     "winRate": 34.78
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 20,
+     "wins": 9,
+     "losses": 9,
+     "ties": 2,
+     "winRate": 45.0
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 20,
+     "wins": 7,
+     "losses": 11,
+     "ties": 2,
+     "winRate": 35.0
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 19,
+     "wins": 13,
+     "losses": 6,
+     "ties": 0,
+     "winRate": 68.42
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 17,
+     "wins": 7,
+     "losses": 10,
+     "ties": 0,
+     "winRate": 41.18
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 15,
+     "wins": 9,
+     "losses": 6,
+     "ties": 0,
+     "winRate": 60.0
+    },
+    "umbreon-hydreigon": {
+     "games": 15,
+     "wins": 5,
+     "losses": 10,
+     "ties": 0,
+     "winRate": 33.33
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 14,
+     "wins": 4,
+     "losses": 10,
+     "ties": 0,
+     "winRate": 28.57
+    },
+    "lopunny-raboot": {
+     "games": 13,
+     "wins": 7,
+     "losses": 5,
+     "ties": 1,
+     "winRate": 53.85
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 1,
+     "wins": 0,
+     "losses": 1,
+     "ties": 0,
+     "winRate": 0.0
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 11,
+     "wins": 4,
+     "losses": 7,
+     "ties": 0,
+     "winRate": 36.36
+    },
+    "giratina-ex-dragonair": {
+     "games": 10,
+     "wins": 5,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "pikachu-ex-pawmot": {
+     "games": 10,
+     "wins": 3,
+     "losses": 7,
+     "ties": 0,
+     "winRate": 30.0
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 9,
+     "wins": 2,
+     "losses": 7,
+     "ties": 0,
+     "winRate": 22.22
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 8,
+     "wins": 4,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 5,
+     "wins": 4,
+     "losses": 1,
+     "ties": 0,
+     "winRate": 80.0
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 5,
+     "wins": 1,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 20.0
+    },
+    "miraidon-ex-magnezone": {
+     "games": 4,
+     "wins": 3,
+     "losses": 1,
+     "ties": 0,
+     "winRate": 75.0
+    }
+   }
   },
   {
    "rank": 23,
@@ -491,7 +4693,198 @@
     "water"
    ],
    "file": "decks/meta/mega-greninja-ex-suicune-ex.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 99,
+     "wins": 47,
+     "losses": 45,
+     "ties": 7,
+     "winRate": 47.47
+    },
+    "umbreon-hydreigon": {
+     "games": 54,
+     "wins": 25,
+     "losses": 28,
+     "ties": 1,
+     "winRate": 46.3
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 48,
+     "wins": 18,
+     "losses": 30,
+     "ties": 0,
+     "winRate": 37.5
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 45,
+     "wins": 23,
+     "losses": 20,
+     "ties": 2,
+     "winRate": 51.11
+    },
+    "giratina-ex-dragonair": {
+     "games": 44,
+     "wins": 14,
+     "losses": 29,
+     "ties": 1,
+     "winRate": 31.82
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 42,
+     "wins": 20,
+     "losses": 20,
+     "ties": 2,
+     "winRate": 47.62
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 30,
+     "wins": 11,
+     "losses": 19,
+     "ties": 0,
+     "winRate": 36.67
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 30,
+     "wins": 11,
+     "losses": 19,
+     "ties": 0,
+     "winRate": 36.67
+    },
+    "pikachu-ex-pawmot": {
+     "games": 29,
+     "wins": 16,
+     "losses": 12,
+     "ties": 1,
+     "winRate": 55.17
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 29,
+     "wins": 4,
+     "losses": 25,
+     "ties": 0,
+     "winRate": 13.79
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 28,
+     "wins": 14,
+     "losses": 14,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "magnezone-miraidon-ex": {
+     "games": 28,
+     "wins": 10,
+     "losses": 18,
+     "ties": 0,
+     "winRate": 35.71
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 26,
+     "wins": 11,
+     "losses": 15,
+     "ties": 0,
+     "winRate": 42.31
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 25,
+     "wins": 6,
+     "losses": 19,
+     "ties": 0,
+     "winRate": 24.0
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 24,
+     "wins": 11,
+     "losses": 12,
+     "ties": 1,
+     "winRate": 45.83
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 20,
+     "wins": 11,
+     "losses": 9,
+     "ties": 0,
+     "winRate": 55.0
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 18,
+     "wins": 6,
+     "losses": 12,
+     "ties": 0,
+     "winRate": 33.33
+    },
+    "miraidon-ex-magnezone": {
+     "games": 15,
+     "wins": 7,
+     "losses": 8,
+     "ties": 0,
+     "winRate": 46.67
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 11,
+     "wins": 5,
+     "losses": 6,
+     "ties": 0,
+     "winRate": 45.45
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 11,
+     "wins": 2,
+     "losses": 8,
+     "ties": 1,
+     "winRate": 18.18
+    },
+    "lopunny-raboot": {
+     "games": 9,
+     "wins": 2,
+     "losses": 7,
+     "ties": 0,
+     "winRate": 22.22
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 8,
+     "wins": 7,
+     "losses": 1,
+     "ties": 0,
+     "winRate": 87.5
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 8,
+     "wins": 3,
+     "losses": 4,
+     "ties": 1,
+     "winRate": 37.5
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 7,
+     "wins": 4,
+     "losses": 3,
+     "ties": 0,
+     "winRate": 57.14
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 5,
+     "wins": 1,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 20.0
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 3,
+     "wins": 2,
+     "losses": 1,
+     "ties": 0,
+     "winRate": 66.67
+    },
+    "entei-ex-charizard": {
+     "games": 2,
+     "wins": 0,
+     "losses": 2,
+     "ties": 0,
+     "winRate": 0.0
+    }
+   }
   },
   {
    "rank": 24,
@@ -512,7 +4905,198 @@
     "psychic"
    ],
    "file": "decks/meta/lopunny-raboot.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 90,
+     "wins": 42,
+     "losses": 47,
+     "ties": 1,
+     "winRate": 46.67
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 55,
+     "wins": 14,
+     "losses": 40,
+     "ties": 1,
+     "winRate": 25.45
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 46,
+     "wins": 19,
+     "losses": 26,
+     "ties": 1,
+     "winRate": 41.3
+    },
+    "magnezone-miraidon-ex": {
+     "games": 34,
+     "wins": 21,
+     "losses": 12,
+     "ties": 1,
+     "winRate": 61.76
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 34,
+     "wins": 15,
+     "losses": 19,
+     "ties": 0,
+     "winRate": 44.12
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 32,
+     "wins": 18,
+     "losses": 14,
+     "ties": 0,
+     "winRate": 56.25
+    },
+    "umbreon-hydreigon": {
+     "games": 32,
+     "wins": 12,
+     "losses": 20,
+     "ties": 0,
+     "winRate": 37.5
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 32,
+     "wins": 8,
+     "losses": 24,
+     "ties": 0,
+     "winRate": 25.0
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 22,
+     "wins": 16,
+     "losses": 5,
+     "ties": 1,
+     "winRate": 72.73
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 22,
+     "wins": 9,
+     "losses": 13,
+     "ties": 0,
+     "winRate": 40.91
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 22,
+     "wins": 5,
+     "losses": 17,
+     "ties": 0,
+     "winRate": 22.73
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 21,
+     "wins": 10,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 47.62
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 17,
+     "wins": 8,
+     "losses": 8,
+     "ties": 1,
+     "winRate": 47.06
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 15,
+     "wins": 10,
+     "losses": 4,
+     "ties": 1,
+     "winRate": 66.67
+    },
+    "giratina-ex-dragonair": {
+     "games": 15,
+     "wins": 5,
+     "losses": 9,
+     "ties": 1,
+     "winRate": 33.33
+    },
+    "pikachu-ex-pawmot": {
+     "games": 1,
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "winRate": 100.0
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 13,
+     "wins": 5,
+     "losses": 7,
+     "ties": 1,
+     "winRate": 38.46
+    },
+    "miraidon-ex-magnezone": {
+     "games": 11,
+     "wins": 6,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 54.55
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 11,
+     "wins": 4,
+     "losses": 7,
+     "ties": 0,
+     "winRate": 36.36
+    },
+    "entei-ex-charizard": {
+     "games": 10,
+     "wins": 3,
+     "losses": 7,
+     "ties": 0,
+     "winRate": 30.0
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 9,
+     "wins": 7,
+     "losses": 2,
+     "ties": 0,
+     "winRate": 77.78
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 9,
+     "wins": 4,
+     "losses": 4,
+     "ties": 1,
+     "winRate": 44.44
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 9,
+     "wins": 3,
+     "losses": 6,
+     "ties": 0,
+     "winRate": 33.33
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 8,
+     "wins": 4,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 8,
+     "wins": 4,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 4,
+     "wins": 3,
+     "losses": 1,
+     "ties": 0,
+     "winRate": 75.0
+    },
+    "lopunny-raboot": {
+     "games": 4,
+     "wins": 2,
+     "losses": 2,
+     "ties": 0,
+     "winRate": 50.0
+    }
+   }
   },
   {
    "rank": 25,
@@ -533,7 +5117,198 @@
     "darkness"
    ],
    "file": "decks/meta/umbreon-mega-sableye-ex.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 67,
+     "wins": 46,
+     "losses": 19,
+     "ties": 2,
+     "winRate": 68.66
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 48,
+     "wins": 22,
+     "losses": 22,
+     "ties": 4,
+     "winRate": 45.83
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 46,
+     "wins": 17,
+     "losses": 29,
+     "ties": 0,
+     "winRate": 36.96
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 45,
+     "wins": 21,
+     "losses": 24,
+     "ties": 0,
+     "winRate": 46.67
+    },
+    "giratina-ex-dragonair": {
+     "games": 44,
+     "wins": 25,
+     "losses": 19,
+     "ties": 0,
+     "winRate": 56.82
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 43,
+     "wins": 17,
+     "losses": 25,
+     "ties": 1,
+     "winRate": 39.53
+    },
+    "umbreon-hydreigon": {
+     "games": 38,
+     "wins": 22,
+     "losses": 14,
+     "ties": 2,
+     "winRate": 57.89
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 31,
+     "wins": 13,
+     "losses": 17,
+     "ties": 1,
+     "winRate": 41.94
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 29,
+     "wins": 10,
+     "losses": 17,
+     "ties": 2,
+     "winRate": 34.48
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 22,
+     "wins": 14,
+     "losses": 8,
+     "ties": 0,
+     "winRate": 63.64
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 22,
+     "wins": 8,
+     "losses": 13,
+     "ties": 1,
+     "winRate": 36.36
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 21,
+     "wins": 13,
+     "losses": 8,
+     "ties": 0,
+     "winRate": 61.9
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 21,
+     "wins": 8,
+     "losses": 13,
+     "ties": 0,
+     "winRate": 38.1
+    },
+    "magnezone-miraidon-ex": {
+     "games": 21,
+     "wins": 8,
+     "losses": 13,
+     "ties": 0,
+     "winRate": 38.1
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 20,
+     "wins": 7,
+     "losses": 13,
+     "ties": 0,
+     "winRate": 35.0
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 17,
+     "wins": 6,
+     "losses": 9,
+     "ties": 2,
+     "winRate": 35.29
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 16,
+     "wins": 11,
+     "losses": 4,
+     "ties": 1,
+     "winRate": 68.75
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 16,
+     "wins": 11,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 68.75
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 11,
+     "wins": 6,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 54.55
+    },
+    "miraidon-ex-magnezone": {
+     "games": 11,
+     "wins": 5,
+     "losses": 6,
+     "ties": 0,
+     "winRate": 45.45
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 11,
+     "wins": 5,
+     "losses": 5,
+     "ties": 1,
+     "winRate": 45.45
+    },
+    "lopunny-raboot": {
+     "games": 9,
+     "wins": 4,
+     "losses": 4,
+     "ties": 1,
+     "winRate": 44.44
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 9,
+     "wins": 1,
+     "losses": 8,
+     "ties": 0,
+     "winRate": 11.11
+    },
+    "pikachu-ex-pawmot": {
+     "games": 7,
+     "wins": 6,
+     "losses": 1,
+     "ties": 0,
+     "winRate": 85.71
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 7,
+     "wins": 2,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 28.57
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 5,
+     "wins": 4,
+     "losses": 1,
+     "ties": 0,
+     "winRate": 80.0
+    },
+    "entei-ex-charizard": {
+     "games": 3,
+     "wins": 1,
+     "losses": 2,
+     "ties": 0,
+     "winRate": 33.33
+    }
+   }
   },
   {
    "rank": 26,
@@ -554,7 +5329,198 @@
     "lightning"
    ],
    "file": "decks/meta/miraidon-ex-magnezone.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 95,
+     "wins": 51,
+     "losses": 44,
+     "ties": 0,
+     "winRate": 53.68
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 48,
+     "wins": 22,
+     "losses": 24,
+     "ties": 2,
+     "winRate": 45.83
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 40,
+     "wins": 21,
+     "losses": 19,
+     "ties": 0,
+     "winRate": 52.5
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 34,
+     "wins": 26,
+     "losses": 7,
+     "ties": 1,
+     "winRate": 76.47
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 28,
+     "wins": 15,
+     "losses": 13,
+     "ties": 0,
+     "winRate": 53.57
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 26,
+     "wins": 15,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 57.69
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 1,
+     "wins": 0,
+     "losses": 1,
+     "ties": 0,
+     "winRate": 0.0
+    },
+    "umbreon-hydreigon": {
+     "games": 25,
+     "wins": 11,
+     "losses": 14,
+     "ties": 0,
+     "winRate": 44.0
+    },
+    "magnezone-miraidon-ex": {
+     "games": 24,
+     "wins": 11,
+     "losses": 13,
+     "ties": 0,
+     "winRate": 45.83
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 23,
+     "wins": 7,
+     "losses": 14,
+     "ties": 2,
+     "winRate": 30.43
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 21,
+     "wins": 11,
+     "losses": 10,
+     "ties": 0,
+     "winRate": 52.38
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 21,
+     "wins": 9,
+     "losses": 12,
+     "ties": 0,
+     "winRate": 42.86
+    },
+    "giratina-ex-dragonair": {
+     "games": 21,
+     "wins": 7,
+     "losses": 13,
+     "ties": 1,
+     "winRate": 33.33
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 17,
+     "wins": 11,
+     "losses": 6,
+     "ties": 0,
+     "winRate": 64.71
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 16,
+     "wins": 8,
+     "losses": 8,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 15,
+     "wins": 8,
+     "losses": 7,
+     "ties": 0,
+     "winRate": 53.33
+    },
+    "pikachu-ex-pawmot": {
+     "games": 13,
+     "wins": 6,
+     "losses": 6,
+     "ties": 1,
+     "winRate": 46.15
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 12,
+     "wins": 8,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 66.67
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 12,
+     "wins": 1,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 8.33
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 11,
+     "wins": 6,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 54.55
+    },
+    "lopunny-raboot": {
+     "games": 11,
+     "wins": 5,
+     "losses": 6,
+     "ties": 0,
+     "winRate": 45.45
+    },
+    "entei-ex-charizard": {
+     "games": 9,
+     "wins": 6,
+     "losses": 3,
+     "ties": 0,
+     "winRate": 66.67
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 5,
+     "wins": 3,
+     "losses": 2,
+     "ties": 0,
+     "winRate": 60.0
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 4,
+     "wins": 2,
+     "losses": 1,
+     "ties": 1,
+     "winRate": 50.0
+    },
+    "miraidon-ex-magnezone": {
+     "games": 4,
+     "wins": 1,
+     "losses": 1,
+     "ties": 2,
+     "winRate": 25.0
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 4,
+     "wins": 1,
+     "losses": 3,
+     "ties": 0,
+     "winRate": 25.0
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 2,
+     "wins": 0,
+     "losses": 2,
+     "ties": 0,
+     "winRate": 0.0
+    }
+   }
   },
   {
    "rank": 27,
@@ -575,7 +5541,198 @@
     "darkness"
    ],
    "file": "decks/meta/umbreon-mega-absol-ex.txt",
-   "cardCount": 20
+   "cardCount": 20,
+   "matchups": {
+    "mega-charizard-y-ex-entei-ex": {
+     "games": 74,
+     "wins": 50,
+     "losses": 21,
+     "ties": 3,
+     "winRate": 67.57
+    },
+    "umbreon-hydreigon": {
+     "games": 51,
+     "wins": 28,
+     "losses": 22,
+     "ties": 1,
+     "winRate": 54.9
+    },
+    "hoopa-ex-mega-absol-ex": {
+     "games": 44,
+     "wins": 19,
+     "losses": 25,
+     "ties": 0,
+     "winRate": 43.18
+    },
+    "suicune-ex-baxcalibur": {
+     "games": 43,
+     "wins": 16,
+     "losses": 26,
+     "ties": 1,
+     "winRate": 37.21
+    },
+    "giratina-ex-dragonair": {
+     "games": 27,
+     "wins": 20,
+     "losses": 6,
+     "ties": 1,
+     "winRate": 74.07
+    },
+    "magnezone-miraidon-ex": {
+     "games": 27,
+     "wins": 19,
+     "losses": 8,
+     "ties": 0,
+     "winRate": 70.37
+    },
+    "greninja-ex-mega-greninja-ex": {
+     "games": 26,
+     "wins": 10,
+     "losses": 16,
+     "ties": 0,
+     "winRate": 38.46
+    },
+    "mega-altaria-ex-espeon": {
+     "games": 26,
+     "wins": 8,
+     "losses": 18,
+     "ties": 0,
+     "winRate": 30.77
+    },
+    "mega-lucario-ex-lucario": {
+     "games": 24,
+     "wins": 13,
+     "losses": 11,
+     "ties": 0,
+     "winRate": 54.17
+    },
+    "vespiquen-ex-shuckle-ex": {
+     "games": 24,
+     "wins": 8,
+     "losses": 14,
+     "ties": 2,
+     "winRate": 33.33
+    },
+    "mega-greninja-ex-greninja-ex": {
+     "games": 22,
+     "wins": 15,
+     "losses": 6,
+     "ties": 1,
+     "winRate": 68.18
+    },
+    "mega-altaria-ex-greninja": {
+     "games": 20,
+     "wins": 5,
+     "losses": 15,
+     "ties": 0,
+     "winRate": 25.0
+    },
+    "mega-mewtwo-x-ex-mew-ex": {
+     "games": 19,
+     "wins": 10,
+     "losses": 7,
+     "ties": 2,
+     "winRate": 52.63
+    },
+    "mega-greninja-ex-suicune-ex": {
+     "games": 18,
+     "wins": 12,
+     "losses": 6,
+     "ties": 0,
+     "winRate": 66.67
+    },
+    "mega-manectric-ex-heliolisk": {
+     "games": 16,
+     "wins": 10,
+     "losses": 6,
+     "ties": 0,
+     "winRate": 62.5
+    },
+    "hydreigon-mega-absol-ex": {
+     "games": 15,
+     "wins": 5,
+     "losses": 10,
+     "ties": 0,
+     "winRate": 33.33
+    },
+    "pikachu-ex-pawmot": {
+     "games": 14,
+     "wins": 9,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 64.29
+    },
+    "mega-mewtwo-x-ex-mega-diancie-ex": {
+     "games": 13,
+     "wins": 9,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 69.23
+    },
+    "umbreon-mega-sableye-ex": {
+     "games": 11,
+     "wins": 5,
+     "losses": 5,
+     "ties": 1,
+     "winRate": 45.45
+    },
+    "umbreon-mega-absol-ex": {
+     "games": 10,
+     "wins": 5,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "chien-pao-ex-baxcalibur": {
+     "games": 9,
+     "wins": 7,
+     "losses": 2,
+     "ties": 0,
+     "winRate": 77.78
+    },
+    "mega-sceptile-ex-greninja": {
+     "games": 9,
+     "wins": 4,
+     "losses": 5,
+     "ties": 0,
+     "winRate": 44.44
+    },
+    "lopunny-raboot": {
+     "games": 8,
+     "wins": 4,
+     "losses": 4,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "dedenne-ex-indeedee-ex": {
+     "games": 6,
+     "wins": 3,
+     "losses": 3,
+     "ties": 0,
+     "winRate": 50.0
+    },
+    "hoopa-ex-mega-sableye-ex": {
+     "games": 5,
+     "wins": 2,
+     "losses": 3,
+     "ties": 0,
+     "winRate": 40.0
+    },
+    "miraidon-ex-magnezone": {
+     "games": 4,
+     "wins": 1,
+     "losses": 2,
+     "ties": 1,
+     "winRate": 25.0
+    },
+    "entei-ex-charizard": {
+     "games": 1,
+     "wins": 0,
+     "losses": 1,
+     "ties": 0,
+     "winRate": 0.0
+    }
+   }
   }
  ]
 }

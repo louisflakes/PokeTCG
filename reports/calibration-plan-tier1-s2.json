@@ -1,0 +1,344 @@
+{
+ "tag": "plan-tier1-s2",
+ "bot": "plan",
+ "decks": "tier1",
+ "plan_scale": 2.0,
+ "games_per_matchup": 100,
+ "head_to_head": {
+  "pairs": 40,
+  "pearson_r": 0.475,
+  "mean_abs_error": 11.57,
+  "favored_side_agreement": 0.571,
+  "decisive_pairs": 28
+ },
+ "overall": {
+  "pearson_r": -0.286,
+  "mean_abs_error": 6.55
+ },
+ "decks_overall": [
+  {
+   "deck": "Mega Charizard Y ex Entei ex",
+   "tier": 1,
+   "real": 50.29,
+   "sim": 48.47
+  },
+  {
+   "deck": "Hoopa ex Mega Absol ex",
+   "tier": 1,
+   "real": 52.71,
+   "sim": 46.39
+  },
+  {
+   "deck": "Suicune ex Baxcalibur",
+   "tier": 1,
+   "real": 51.47,
+   "sim": 58.18
+  },
+  {
+   "deck": "Mega Altaria ex Espeon",
+   "tier": 1,
+   "real": 54.01,
+   "sim": 43.66
+  },
+  {
+   "deck": "Magnezone Miraidon ex",
+   "tier": 1,
+   "real": 53.94,
+   "sim": 47.31
+  },
+  {
+   "deck": "Mega Altaria ex Greninja",
+   "tier": 1,
+   "real": 53.39,
+   "sim": 56.68
+  },
+  {
+   "deck": "Vespiquen ex Shuckle ex",
+   "tier": 1,
+   "real": 52.78,
+   "sim": 42.07
+  }
+ ],
+ "pairs_detail": [
+  {
+   "deck": "Mega Charizard Y ex Entei ex",
+   "opponent": "Hoopa ex Mega Absol ex",
+   "sim": 54.0,
+   "real": 40.7,
+   "real_games": 570
+  },
+  {
+   "deck": "Mega Charizard Y ex Entei ex",
+   "opponent": "Magnezone Miraidon ex",
+   "sim": 64.0,
+   "real": 53.52,
+   "real_games": 383
+  },
+  {
+   "deck": "Mega Charizard Y ex Entei ex",
+   "opponent": "Mega Altaria ex Espeon",
+   "sim": 51.0,
+   "real": 46.37,
+   "real_games": 468
+  },
+  {
+   "deck": "Mega Charizard Y ex Entei ex",
+   "opponent": "Mega Altaria ex Greninja",
+   "sim": 38.0,
+   "real": 46.65,
+   "real_games": 403
+  },
+  {
+   "deck": "Mega Charizard Y ex Entei ex",
+   "opponent": "Suicune ex Baxcalibur",
+   "sim": 20.0,
+   "real": 30.08,
+   "real_games": 492
+  },
+  {
+   "deck": "Mega Charizard Y ex Entei ex",
+   "opponent": "Vespiquen ex Shuckle ex",
+   "sim": 75.0,
+   "real": 54.25,
+   "real_games": 365
+  },
+  {
+   "deck": "Hoopa ex Mega Absol ex",
+   "opponent": "Magnezone Miraidon ex",
+   "sim": 50.0,
+   "real": 38.43,
+   "real_games": 268
+  },
+  {
+   "deck": "Hoopa ex Mega Absol ex",
+   "opponent": "Mega Altaria ex Espeon",
+   "sim": 62.0,
+   "real": 65.94,
+   "real_games": 320
+  },
+  {
+   "deck": "Hoopa ex Mega Absol ex",
+   "opponent": "Mega Altaria ex Greninja",
+   "sim": 54.0,
+   "real": 56.52,
+   "real_games": 276
+  },
+  {
+   "deck": "Hoopa ex Mega Absol ex",
+   "opponent": "Mega Charizard Y ex Entei ex",
+   "sim": 46.0,
+   "real": 57.02,
+   "real_games": 570
+  },
+  {
+   "deck": "Hoopa ex Mega Absol ex",
+   "opponent": "Suicune ex Baxcalibur",
+   "sim": 22.0,
+   "real": 55.09,
+   "real_games": 334
+  },
+  {
+   "deck": "Hoopa ex Mega Absol ex",
+   "opponent": "Vespiquen ex Shuckle ex",
+   "sim": 56.0,
+   "real": 22.34,
+   "real_games": 291
+  },
+  {
+   "deck": "Suicune ex Baxcalibur",
+   "opponent": "Hoopa ex Mega Absol ex",
+   "sim": 63.0,
+   "real": 43.11,
+   "real_games": 334
+  },
+  {
+   "deck": "Suicune ex Baxcalibur",
+   "opponent": "Magnezone Miraidon ex",
+   "sim": 48.0,
+   "real": 46.01,
+   "real_games": 213
+  },
+  {
+   "deck": "Suicune ex Baxcalibur",
+   "opponent": "Mega Altaria ex Espeon",
+   "sim": 51.0,
+   "real": 44.06,
+   "real_games": 261
+  },
+  {
+   "deck": "Suicune ex Baxcalibur",
+   "opponent": "Mega Altaria ex Greninja",
+   "sim": 37.0,
+   "real": 41.74,
+   "real_games": 230
+  },
+  {
+   "deck": "Suicune ex Baxcalibur",
+   "opponent": "Mega Charizard Y ex Entei ex",
+   "sim": 78.0,
+   "real": 66.46,
+   "real_games": 492
+  },
+  {
+   "deck": "Suicune ex Baxcalibur",
+   "opponent": "Vespiquen ex Shuckle ex",
+   "sim": 53.0,
+   "real": 29.75,
+   "real_games": 242
+  },
+  {
+   "deck": "Mega Altaria ex Espeon",
+   "opponent": "Hoopa ex Mega Absol ex",
+   "sim": 31.0,
+   "real": 32.19,
+   "real_games": 320
+  },
+  {
+   "deck": "Mega Altaria ex Espeon",
+   "opponent": "Mega Altaria ex Greninja",
+   "sim": 53.0,
+   "real": 59.69,
+   "real_games": 196
+  },
+  {
+   "deck": "Mega Altaria ex Espeon",
+   "opponent": "Mega Charizard Y ex Entei ex",
+   "sim": 45.0,
+   "real": 52.14,
+   "real_games": 468
+  },
+  {
+   "deck": "Mega Altaria ex Espeon",
+   "opponent": "Suicune ex Baxcalibur",
+   "sim": 43.0,
+   "real": 53.26,
+   "real_games": 261
+  },
+  {
+   "deck": "Mega Altaria ex Espeon",
+   "opponent": "Vespiquen ex Shuckle ex",
+   "sim": 47.0,
+   "real": 38.42,
+   "real_games": 177
+  },
+  {
+   "deck": "Magnezone Miraidon ex",
+   "opponent": "Hoopa ex Mega Absol ex",
+   "sim": 50.0,
+   "real": 59.7,
+   "real_games": 268
+  },
+  {
+   "deck": "Magnezone Miraidon ex",
+   "opponent": "Mega Altaria ex Espeon",
+   "sim": 61.0,
+   "real": 39.64,
+   "real_games": 222
+  },
+  {
+   "deck": "Magnezone Miraidon ex",
+   "opponent": "Mega Altaria ex Greninja",
+   "sim": 40.0,
+   "real": 56.02,
+   "real_games": 191
+  },
+  {
+   "deck": "Magnezone Miraidon ex",
+   "opponent": "Mega Charizard Y ex Entei ex",
+   "sim": 31.0,
+   "real": 45.17,
+   "real_games": 383
+  },
+  {
+   "deck": "Magnezone Miraidon ex",
+   "opponent": "Suicune ex Baxcalibur",
+   "sim": 50.0,
+   "real": 51.64,
+   "real_games": 213
+  },
+  {
+   "deck": "Magnezone Miraidon ex",
+   "opponent": "Vespiquen ex Shuckle ex",
+   "sim": 70.0,
+   "real": 87.86,
+   "real_games": 173
+  },
+  {
+   "deck": "Mega Altaria ex Greninja",
+   "opponent": "Hoopa ex Mega Absol ex",
+   "sim": 45.0,
+   "real": 40.22,
+   "real_games": 276
+  },
+  {
+   "deck": "Mega Altaria ex Greninja",
+   "opponent": "Mega Altaria ex Espeon",
+   "sim": 42.0,
+   "real": 35.71,
+   "real_games": 196
+  },
+  {
+   "deck": "Mega Altaria ex Greninja",
+   "opponent": "Mega Charizard Y ex Entei ex",
+   "sim": 66.0,
+   "real": 50.37,
+   "real_games": 403
+  },
+  {
+   "deck": "Mega Altaria ex Greninja",
+   "opponent": "Suicune ex Baxcalibur",
+   "sim": 54.0,
+   "real": 54.35,
+   "real_games": 230
+  },
+  {
+   "deck": "Mega Altaria ex Greninja",
+   "opponent": "Vespiquen ex Shuckle ex",
+   "sim": 65.0,
+   "real": 59.66,
+   "real_games": 176
+  },
+  {
+   "deck": "Vespiquen ex Shuckle ex",
+   "opponent": "Hoopa ex Mega Absol ex",
+   "sim": 52.0,
+   "real": 76.63,
+   "real_games": 291
+  },
+  {
+   "deck": "Vespiquen ex Shuckle ex",
+   "opponent": "Magnezone Miraidon ex",
+   "sim": 22.0,
+   "real": 12.14,
+   "real_games": 173
+  },
+  {
+   "deck": "Vespiquen ex Shuckle ex",
+   "opponent": "Mega Altaria ex Espeon",
+   "sim": 58.0,
+   "real": 59.32,
+   "real_games": 177
+  },
+  {
+   "deck": "Vespiquen ex Shuckle ex",
+   "opponent": "Mega Altaria ex Greninja",
+   "sim": 36.0,
+   "real": 39.2,
+   "real_games": 176
+  },
+  {
+   "deck": "Vespiquen ex Shuckle ex",
+   "opponent": "Mega Charizard Y ex Entei ex",
+   "sim": 40.0,
+   "real": 45.48,
+   "real_games": 365
+  },
+  {
+   "deck": "Vespiquen ex Shuckle ex",
+   "opponent": "Suicune ex Baxcalibur",
+   "sim": 41.0,
+   "real": 68.18,
+   "real_games": 242
+  }
+ ]
+}

@@ -6,7 +6,8 @@ current format, this saves one sample decklist: the first one Limitless lists
 for that archetype, which is a top finish. It writes:
 
   decks/meta/<slug>.txt   decklist in simulator format (Energy: line + "N Name SET NUM")
-  decks/meta/index.json   rank, tier, meta share, win rate, record and source links
+  decks/meta/index.json   rank, tier, meta share, win rate, record, source links, and real
+                          head-to-head results vs the other kept archetypes ("matchups")
 
 Tiers are based on how often you will face the deck (meta share):
   Tier 1: >= 5%    Tier 2: 2-5%    Tier 3: 1-2%
@@ -56,6 +57,32 @@ def energy_for(deck_lines, cards_by_key):
     return sorted(types or fallback)
 
 
+def parse_decklist(page):
+    m = re.search(r"const decklist = `(.*?)`", page, re.S)
+    lines, energy = [], None
+    if not m:
+        return lines, energy
+    for line in html.unescape(m.group(1)).strip().splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        if line.startswith("Energy:"):
+            energy = [e.strip().lower() for e in line[7:].split(",") if e.strip()]
+            continue
+        count, rest = line.split(" ", 1)
+        name, s, n = rest.rsplit(" ", 2)
+        lines.append((int(count), name, s, int(n)))
+    return lines, energy
+
+
+def matches_archetype(archetype, lines):
+    """True if the archetype name is made up entirely of card names in the list."""
+    rest = archetype
+    for name in sorted({name for _, name, _, _ in lines}, key=len, reverse=True):
+        rest = rest.replace(name, " ")
+    return not rest.strip()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--set", default="C1", help="newest set code of the format")
@@ -95,25 +122,19 @@ def main():
     for a in archetypes:
         time.sleep(1)  # be polite to Limitless
         arch_page = get(a["archetypeUrl"])
-        first = re.search(r'href="(/tournament/[^"]+/decklist)"', arch_page)
-        if not first:
-            print(f"no decklist found for {a['name']}", file=sys.stderr)
+        links = list(dict.fromkeys(re.findall(r'href="(/tournament/[^"]+/decklist)"', arch_page)))
+        found = None
+        for link in links[:10]:  # first list whose Pokémon match the archetype name
+            time.sleep(1)
+            lines, energy = parse_decklist(get(BASE + link))
+            if lines and matches_archetype(a["name"], lines):
+                found = (link, lines, energy)
+                break
+        if not found:
+            print(f"no matching decklist found for {a['name']}", file=sys.stderr)
             continue
-        a["decklistUrl"] = BASE + first.group(1)
-        time.sleep(1)
-        dl_page = get(a["decklistUrl"])
-        m = re.search(r"const decklist = `(.*?)`", dl_page, re.S)
-        lines, energy = [], None
-        for line in html.unescape(m.group(1)).strip().splitlines():
-            line = line.strip()
-            if not line:
-                continue
-            if line.startswith("Energy:"):
-                energy = [e.strip().lower() for e in line[7:].split(",") if e.strip()]
-                continue
-            count, rest = line.split(" ", 1)
-            name, s, n = rest.rsplit(" ", 2)
-            lines.append((int(count), name, s, int(n)))
+        link, lines, energy = found
+        a["decklistUrl"] = BASE + link
         energy = energy or energy_for([(c, s, n) for c, _, s, n in lines], cards_by_key)
         slug = re.sub(r"[^a-z0-9]+", "-", a["name"].lower()).strip("-")
         a.update({"slug": slug, "tier": tier_for(a["share"]), "energy": energy,
@@ -123,6 +144,22 @@ def main():
         (out_dir / f"{slug}.txt").write_text("\n".join(body) + "\n")
         print(f"T{a['tier']} #{a['rank']:>2} {a['name']:<40} {a['share']:>5.2f}%  WR {a['winRate']:.2f}%",
               file=sys.stderr)
+
+    # Real head-to-head results between the archetypes we keep.
+    by_name = {a["name"]: a for a in archetypes if "slug" in a}
+    for a in by_name.values():
+        time.sleep(1)
+        url = a["archetypeUrl"].replace("?", "/matchups?", 1)
+        page = get(url)
+        a["matchups"] = {}
+        for row in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S):
+            cells = [text(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]
+            if len(cells) < 5 or cells[1] not in by_name:
+                continue
+            w, l, t = (int(x) for x in cells[3].split(" - "))
+            a["matchups"][by_name[cells[1]]["slug"]] = {
+                "games": int(cells[2]), "wins": w, "losses": l, "ties": t,
+                "winRate": float(cells[4].rstrip("%"))}
 
     (out_dir / "index.json").write_text(json.dumps({
         "source": f"{BASE}/decks?game=POCKET&format=standard&set={args.set}",

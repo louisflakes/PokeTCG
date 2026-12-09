@@ -3,3 +3,9 @@ __pycache__/
 .DS_Store
 node_modules/
 vendor/
+/sim/target/
+reports/.calibration/
+reports/.opponents/
+reports/replays/
+reports-cal-*.log
+reports/raw/

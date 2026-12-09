@@ -1,0 +1,22 @@
+{
+ "summary": "Hoopa ex chips with Shadow Bullet (30 Active + 20 bench) to set up Cyrus knockouts. Mega Absol ex strips Supporters with Darkness Claw. Darkrai ex's Nightmare Aura deals 20 on every Darkness attach. Keep the bench small to give up few points.",
+ "attackers": [
+  {
+   "name": "Hoopa ex",
+   "weight": 1.0
+  },
+  {
+   "name": "Mega Absol ex",
+   "weight": 0.9
+  },
+  {
+   "name": "Darkrai ex",
+   "weight": 0.6
+  }
+ ],
+ "front": [],
+ "setup": [
+  "Darkrai ex"
+ ],
+ "bench_target": 2
+}

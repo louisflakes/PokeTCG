@@ -1,0 +1,21 @@
+{
+ "summary": "Magneton's Volt Charge builds Lightning energy on the board. Miraidon ex drops from hand, switches in and pulls all energy onto itself for a huge Hadron Ray. Magnezone's Mirror Shot hits and can stop attacks. Oricorio walls ex attackers.",
+ "attackers": [
+  {
+   "name": "Miraidon ex",
+   "weight": 1.0
+  },
+  {
+   "name": "Magnezone",
+   "weight": 0.8
+  }
+ ],
+ "front": [
+  "Oricorio"
+ ],
+ "setup": [
+  "Magnemite",
+  "Magneton"
+ ],
+ "bench_target": 3
+}

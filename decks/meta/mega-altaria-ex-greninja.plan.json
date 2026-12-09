@@ -1,0 +1,22 @@
+{
+ "summary": "Greninja's Water Shuriken pings 20 every turn. Chingling's Jingly Noise blocks the opponent's Items. Mega Altaria ex builds up and hits for 40 + 30 per benched Pokémon.",
+ "attackers": [
+  {
+   "name": "Mega Altaria ex",
+   "weight": 1.0
+  },
+  {
+   "name": "Greninja",
+   "weight": 0.6
+  }
+ ],
+ "front": [
+  "Chingling",
+  "Swablu"
+ ],
+ "setup": [
+  "Froakie",
+  "Greninja"
+ ],
+ "bench_target": 3
+}

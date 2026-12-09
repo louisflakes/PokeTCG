@@ -1,0 +1,25 @@
+{
+ "summary": "Suicune ex holds the Active spot, drawing and dealing 20 per benched Pokémon. Baxcalibur's Ice Maker adds Water energy to the Active every turn. Chien-Pao ex snipes 130 anywhere.",
+ "attackers": [
+  {
+   "name": "Suicune ex",
+   "weight": 1.0
+  },
+  {
+   "name": "Chien-Pao ex",
+   "weight": 0.7
+  },
+  {
+   "name": "Baxcalibur",
+   "weight": 0.6
+  }
+ ],
+ "front": [
+  "Suicune ex"
+ ],
+ "setup": [
+  "Frigibax",
+  "Baxcalibur"
+ ],
+ "bench_target": 3
+}

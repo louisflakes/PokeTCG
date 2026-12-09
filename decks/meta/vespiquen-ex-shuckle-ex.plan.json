@@ -1,0 +1,24 @@
+{
+ "summary": "Shuckle ex walls the Active spot (takes -20 damage) while Vespiquen ex powers up. Chase Order discards a benched Basic Grass Pokémon for 140 damage. Fragrant Forest keeps finding Basics. Teal Mask Ogerpon ex stops Special Conditions.",
+ "attackers": [
+  {
+   "name": "Vespiquen ex",
+   "weight": 1.0
+  },
+  {
+   "name": "Teal Mask Ogerpon ex",
+   "weight": 0.5
+  },
+  {
+   "name": "Shuckle ex",
+   "weight": 0.4
+  }
+ ],
+ "front": [
+  "Shuckle ex"
+ ],
+ "setup": [
+  "Combee"
+ ],
+ "bench_target": 3
+}

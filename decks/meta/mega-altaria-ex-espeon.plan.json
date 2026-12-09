@@ -1,0 +1,28 @@
+{
+ "summary": "Sleep-lock the opponent with Igglybuff, Darkrai and Espeon (Bad Dreams adds 20 per turn) while Mega Altaria ex builds energy on the bench. Mega Harmony gets +30 per benched Pokémon, so fill the bench.",
+ "attackers": [
+  {
+   "name": "Mega Altaria ex",
+   "weight": 1.0
+  },
+  {
+   "name": "Espeon",
+   "weight": 0.5
+  },
+  {
+   "name": "Darkrai",
+   "weight": 0.4
+  }
+ ],
+ "front": [
+  "Igglybuff",
+  "Espeon",
+  "Darkrai"
+ ],
+ "setup": [
+  "Darkrai",
+  "Swablu",
+  "Eevee"
+ ],
+ "bench_target": 3
+}

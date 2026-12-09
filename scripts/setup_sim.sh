@@ -12,4 +12,6 @@ fi
 git -C "$DIR" fetch --depth 1 origin "$COMMIT"
 git -C "$DIR" checkout -q "$COMMIT"
 cargo build --release --manifest-path "$DIR/Cargo.toml"
-echo "Simulator built: $DIR/target/release/deckgym"
+echo "Engine built: $DIR/target/release/deckgym"
+cargo build --release --manifest-path "$ROOT/sim/Cargo.toml"
+echo "Playtester built: $ROOT/sim/target/release/pocketlab"
